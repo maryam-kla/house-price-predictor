@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Import listings{% endblock %}
+{% block content %}
+<nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="{{ url_for('main.properties') }}">Listings</a></li><li class="breadcrumb-item active">Import</li></ol></nav>
+<h1 class="h3 mb-3">Import listings from CSV</h1>
+<div class="row g-4">
+  <div class="col-lg-6">
+    <form method="post" enctype="multipart/form-data" class="card card-body shadow-sm">
+      {{ csrf_field() }}
+      <label class="form-label" for="file">CSV file (max 5 MB)</label>
+      <input class="form-control" type="file" id="file" name="file" accept=".csv,text/csv" required>
+      <div class="form-text">Every row is validated with the same rules as the listing form. Invalid rows are skipped and reported below.</div>
+      <div class="mt-3"><button class="btn btn-brand" type="submit"><i class="bi bi-upload me-1"></i> Import</button></div>
+    </form>
+    {% if report %}
+      <div class="card shadow-sm mt-4"><div class="card-body">
+        <h2 class="h6">Import report</h2>
+        <p class="mb-2">{{ report.summary() }}</p>
+        {% if report.invalid_rows %}
+          <div class="table-responsive" style="max-height: 300px;">
+            <table class="table table-sm small mb-0">
+              <thead><tr><th>CSV line</th><th>Problem</th></tr></thead>
+              <tbody>{% for line, msg in report.invalid_rows %}<tr><td>{{ line }}</td><td class="text-wrap">{{ msg }}</td></tr>{% endfor %}</tbody>
+            </table>
+          </div>
+        {% endif %}
+      </div></div>
+    {% endif %}
+  </div>
+  <div class="col-lg-6">
+    <div class="card shadow-sm"><div class="card-body">
+      <h2 class="h6">Expected columns</h2>
+      <p class="small text-secondary">The first row must be a header. Column names are not case-sensitive. <code>title</code> is optional and is generated when blank.</p>
+      <p class="small"><code>{{ columns|join(', ') }}</code></p>
+      <ul class="small text-secondary mb-0">
+        <li><strong>location</strong>: one of {{ LOCATIONS|join(', ') }}</li>
+        <li><strong>property_type</strong>: one of {{ PROPERTY_TYPES|join(', ') }}</li>
+        <li><strong>furnished, has_pool, has_security</strong>: 1/0, yes/no or true/false</li>
+        <li><strong>price</strong>: asking price in Naira, without the ₦ sign</li>
+      </ul>
+      <p class="small mt-3 mb-0">Tip: <a href="{{ url_for('main.properties_export', fmt='csv') }}">export the current listings</a> to get a correctly formatted template.</p>
+    </div></div>
+  </div>
+</div>
+{% endblock %}

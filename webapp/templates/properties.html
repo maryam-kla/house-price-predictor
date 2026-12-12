@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% from "_macros.html" import property_row with context %}
+{% block title %}Listings{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+  <div>
+    <h1 class="h3 mb-0">Property listings</h1>
+    <p class="text-secondary mb-0">{{ total }} listing{{ 's' if total != 1 }} found</p>
+  </div>
+  <div class="d-flex flex-wrap gap-2">
+    <a class="btn btn-brand" href="{{ url_for('main.property_new') }}"><i class="bi bi-plus-lg me-1"></i> Add listing</a>
+    <a class="btn btn-outline-secondary" href="{{ url_for('main.properties_import') }}"><i class="bi bi-upload me-1"></i> Import CSV</a>
+    <div class="btn-group">
+      <a class="btn btn-outline-secondary" href="{{ url_for('main.properties_export', fmt='csv') }}"><i class="bi bi-download me-1"></i> CSV</a>
+      <a class="btn btn-outline-secondary" href="{{ url_for('main.properties_export', fmt='json') }}">JSON</a>
+    </div>
+  </div>
+</div>
+
+<form class="card card-body shadow-sm mb-3" method="get">
+  <div class="row g-2 align-items-end">
+    <div class="col-md-3"><label class="form-label small" for="q">Search</label><input class="form-control" id="q" name="q" value="{{ args.get('q', '') }}" placeholder="Title or location"></div>
+    <div class="col-md-3"><label class="form-label small" for="flocation">Location</label>
+      <select class="form-select" id="flocation" name="location"><option value="">All</option>{% for l in LOCATIONS %}<option {{ 'selected' if args.get('location') == l }}>{{ l }}</option>{% endfor %}</select></div>
+    <div class="col-md-2"><label class="form-label small" for="ftype">Type</label>
+      <select class="form-select" id="ftype" name="property_type"><option value="">All</option>{% for t in PROPERTY_TYPES %}<option {{ 'selected' if args.get('property_type') == t }}>{{ t }}</option>{% endfor %}</select></div>
+    <div class="col-md-2"><label class="form-label small" for="fbeds">Min. beds</label><input class="form-control" type="number" min="1" id="fbeds" name="min_bedrooms" value="{{ args.get('min_bedrooms', '') }}"></div>
+    <div class="col-md-2"><label class="form-label small" for="fsort">Sort by</label>
+      <select class="form-select" id="fsort" name="sort">
+        {% for key, label in [('id', 'Newest'), ('price', 'Price'), ('size_sqm', 'Size'), ('bedrooms', 'Bedrooms'), ('location', 'Location')] %}
+          <option value="{{ key }}" {{ 'selected' if sort == key }}>{{ label }}</option>{% endfor %}
+      </select></div>
+    <div class="col-12 d-flex gap-2">
+      <select class="form-select w-auto" name="order" aria-label="Order"><option value="desc" {{ 'selected' if order == 'desc' }}>Descending</option><option value="asc" {{ 'selected' if order == 'asc' }}>Ascending</option></select>
+      <button class="btn btn-brand" type="submit">Apply</button>
+      <a class="btn btn-link" href="{{ url_for('main.properties') }}">Clear</a>
+    </div>
+  </div>
+</form>
+
+{% if items %}
+<div class="card shadow-sm">
+  <div class="table-responsive">
+    <table class="table table-hover align-middle mb-0">
+      <thead class="table-light"><tr><th>#</th><th>Title</th><th>Location</th><th>Type</th><th class="text-end">Beds</th><th class="text-end">Sqm</th><th class="text-end">Price</th></tr></thead>
+      <tbody>{% for p in items %}{{ property_row(p) }}{% endfor %}</tbody>
+    </table>
+  </div>
+</div>
+{% if pages > 1 %}
+<nav class="mt-3" aria-label="Pages">
+  <ul class="pagination justify-content-center flex-wrap">
+    {% set base = args.to_dict() %}
+    {% macro page_link(n, label=None) %}{% set _ = base.update({'page': n}) %}<a class="page-link" href="{{ url_for('main.properties', **base) }}">{{ label or n }}</a>{% endmacro %}
+    <li class="page-item {{ 'disabled' if page <= 1 }}">{{ page_link(page - 1 if page > 1 else 1, '‹ Prev') }}</li>
+    {% for n in range(1, pages + 1) %}
+      {% if n == 1 or n == pages or (n >= page - 2 and n <= page + 2) %}
+        <li class="page-item {{ 'active' if n == page }}">{{ page_link(n) }}</li>
+      {% elif n == page - 3 or n == page + 3 %}
+        <li class="page-item disabled"><span class="page-link">…</span></li>
+      {% endif %}
+    {% endfor %}
+    <li class="page-item {{ 'disabled' if page >= pages }}">{{ page_link(page + 1 if page < pages else pages, 'Next ›') }}</li>
+  </ul>
+</nav>
+{% endif %}
+{% else %}
+  <div class="text-center text-secondary py-5 card">No listings match. <a href="{{ url_for('main.property_new') }}">Add one</a>.</div>
+{% endif %}
+{% endblock %}

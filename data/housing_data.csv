@@ -1,0 +1,2001 @@
+location,property_type,bedrooms,bathrooms,size_sqm,year_built,parking_spaces,furnished,has_pool,has_security,price
+Victoria Island,Terrace,5,6,321,1989,1,0,0,1,247650000
+Victoria Island,Terrace,5,5,335,2017,3,1,0,1,443170000
+Lekki,Detached Duplex,7,7,446,2000,3,1,0,1,346230000
+Ikorodu,Detached Duplex,8,8,630,1994,3,0,1,1,121590000
+Lekki,Detached Duplex,7,6,485,2015,4,0,1,0,392870000
+Festac,Flat,1,2,61,2010,0,0,0,1,12940000
+Lekki Phase 1,Detached Duplex,6,5,501,1983,3,0,0,1,352160000
+Surulere,Terrace,3,4,192,2019,1,1,0,1,81110000
+Victoria Island,Detached Duplex,8,8,592,1999,3,1,1,0,925700000
+Festac,Flat,2,2,140,2012,2,0,0,0,26520000
+Ojodu,Flat,3,2,213,2002,1,0,0,0,41910000
+Yaba,Flat,1,1,75,2000,0,1,0,1,22350000
+Ikoyi,Detached Duplex,7,8,483,1986,3,1,0,1,783910000
+Magodo,Terrace,4,3,178,2007,1,0,0,1,79680000
+Lekki,Penthouse,5,4,334,1982,4,0,0,1,157090000
+Victoria Island,Flat,1,2,113,2000,0,0,0,1,76950000
+Lekki,Detached Duplex,6,5,412,2013,3,1,0,1,303720000
+Yaba,Semi-Detached Duplex,3,3,281,2017,1,0,0,1,126740000
+Ojodu,Flat,1,2,67,2024,1,0,0,0,17380000
+Ojodu,Terrace,4,4,304,1997,2,0,0,0,62970000
+Ikoyi,Bungalow,2,1,162,1996,0,1,0,0,132680000
+Magodo,Flat,2,1,62,1986,2,1,0,0,18010000
+Ikeja GRA,Bungalow,4,3,320,2017,2,1,0,0,222760000
+Victoria Island,Flat,3,3,207,2005,2,1,0,1,237840000
+Banana Island,Penthouse,5,5,437,2009,3,1,0,0,898120000
+Surulere,Semi-Detached Duplex,4,3,333,1997,3,0,0,1,127030000
+Lekki,Detached Duplex,8,7,663,2020,4,1,0,1,603380000
+Ikoyi,Penthouse,3,3,232,1987,0,1,1,1,320690000
+Ikeja GRA,Detached Duplex,7,7,465,2025,4,0,1,1,660410000
+Ikeja,Flat,2,1,151,1982,0,0,0,0,31240000
+Festac,Bungalow,5,6,394,2006,3,0,0,1,97770000
+Surulere,Bungalow,3,4,249,2009,2,1,0,1,95290000
+Ajah,Terrace,3,3,215,1988,1,0,0,1,53110000
+Yaba,Semi-Detached Duplex,6,5,386,2017,3,0,0,0,169060000
+Magodo,Bungalow,3,4,156,2009,3,1,0,1,65550000
+Victoria Island,Bungalow,5,6,286,2016,2,1,0,1,325990000
+Victoria Island,Semi-Detached Duplex,5,5,302,2013,3,0,0,0,349720000
+Surulere,Flat,1,2,74,1999,0,0,0,0,18140000
+Gbagada,Terrace,3,2,212,2024,2,0,0,0,75210000
+Banana Island,Penthouse,7,6,429,1997,5,0,0,1,1153470000
+Ikorodu,Flat,2,2,154,2005,2,0,0,1,18100000
+Ikoyi,Terrace,5,5,333,1985,1,0,0,0,299410000
+Gbagada,Detached Duplex,8,9,585,2011,4,1,1,0,426460000
+Ikorodu,Bungalow,4,3,303,1980,3,0,0,1,23860000
+Lekki Phase 1,Bungalow,6,5,379,2018,4,1,0,1,318740000
+Yaba,Detached Duplex,8,8,576,1987,3,1,1,0,362090000
+Surulere,Flat,3,3,158,1990,0,1,0,1,39450000
+Ikorodu,Terrace,4,5,306,2006,2,0,0,1,49360000
+Lekki Phase 1,Penthouse,3,3,227,2011,3,1,1,1,302730000
+Ikeja GRA,Terrace,4,5,272,1998,1,1,0,1,168610000
+Lekki,Terrace,2,2,195,1996,1,0,0,1,77820000
+Magodo,Semi-Detached Duplex,4,4,294,1996,2,0,0,0,121730000
+Surulere,Detached Duplex,6,6,427,1997,3,1,0,1,191940000
+Ikeja,Terrace,3,2,184,2014,1,0,0,1,78510000
+Lekki Phase 1,Flat,1,1,118,1983,1,1,0,0,54320000
+Ojodu,Detached Duplex,5,6,285,2004,3,1,0,0,99910000
+Lekki Phase 1,Penthouse,4,5,225,2018,3,0,0,1,247830000
+Ajah,Flat,3,3,205,1990,2,0,0,1,42970000
+Lekki,Bungalow,4,3,298,1998,2,1,0,1,142110000
+Yaba,Bungalow,4,5,255,2019,2,0,0,0,89000000
+Magodo,Semi-Detached Duplex,3,3,223,2025,2,1,0,1,136440000
+Ikorodu,Penthouse,5,4,323,2007,2,1,0,0,62160000
+Festac,Terrace,5,5,302,2003,2,0,0,1,88470000
+Yaba,Terrace,4,4,260,2024,1,1,0,0,120400000
+Ikoyi,Flat,2,1,184,2020,1,0,0,0,200040000
+Ojodu,Semi-Detached Duplex,6,6,376,2017,3,0,1,1,151570000
+Surulere,Detached Duplex,8,9,686,1998,4,1,0,0,337470000
+Festac,Semi-Detached Duplex,5,6,349,1998,2,0,0,0,100940000
+Surulere,Flat,2,3,154,1985,1,1,0,1,35280000
+Lekki,Bungalow,6,7,399,1998,3,0,0,0,152180000
+Ikoyi,Bungalow,4,4,259,1984,1,1,1,1,250080000
+Ajah,Terrace,2,3,234,2014,0,1,0,1,64950000
+Ikorodu,Semi-Detached Duplex,6,7,363,2008,2,1,0,1,86670000
+Gbagada,Semi-Detached Duplex,5,5,374,2000,3,0,0,0,136060000
+Lekki,Flat,3,4,149,1999,1,0,0,1,52690000
+Gbagada,Flat,1,1,66,1983,0,0,0,1,13990000
+Gbagada,Flat,2,2,171,2024,1,0,1,1,63610000
+Lekki,Flat,1,1,141,1995,1,0,0,1,56800000
+Magodo,Terrace,5,4,286,2014,3,1,0,0,148940000
+Lekki,Flat,1,1,82,1980,1,1,0,0,29060000
+Victoria Island,Semi-Detached Duplex,6,6,386,1992,4,1,0,0,410770000
+Festac,Bungalow,5,6,247,2025,3,0,0,0,69850000
+Lekki,Terrace,3,2,213,2019,0,1,0,0,128870000
+Ikoyi,Detached Duplex,6,5,429,2007,3,1,0,1,720790000
+Victoria Island,Flat,2,3,62,2006,1,0,0,1,47410000
+Magodo,Flat,1,1,68,1993,1,0,1,1,25960000
+Festac,Flat,1,2,157,2004,1,0,0,0,27880000
+Ajah,Terrace,3,2,252,2016,2,0,0,0,67910000
+Banana Island,Flat,3,4,213,2011,1,0,0,0,300070000
+Banana Island,Semi-Detached Duplex,3,3,363,2016,3,1,0,0,647870000
+Ikeja,Flat,2,1,178,1989,1,0,0,1,51750000
+Ojodu,Semi-Detached Duplex,4,3,327,2007,2,0,0,1,97210000
+Surulere,Flat,1,1,169,1981,0,1,0,0,34000000
+Ojodu,Flat,1,1,89,2001,0,1,0,0,19610000
+Yaba,Flat,1,1,100,1994,0,0,0,0,24160000
+Surulere,Flat,2,1,82,2005,0,0,0,1,21010000
+Victoria Island,Flat,2,1,196,2004,1,0,0,0,140950000
+Surulere,Flat,4,3,210,2021,1,1,0,1,82170000
+Ikoyi,Flat,3,3,173,2006,1,0,0,1,167290000
+Ikorodu,Penthouse,6,5,464,2003,5,0,0,1,101670000
+Ajah,Penthouse,6,5,334,1986,3,1,1,1,153900000
+Banana Island,Bungalow,3,2,210,2001,2,0,0,0,251520000
+Festac,Terrace,3,4,180,2011,1,1,0,0,48450000
+Ajah,Detached Duplex,6,6,379,2000,3,1,0,1,149230000
+Ajah,Flat,1,1,84,2002,1,1,0,1,20840000
+Ajah,Semi-Detached Duplex,5,5,304,1995,3,0,0,1,81260000
+Lekki,Detached Duplex,8,9,746,2014,5,0,0,0,587880000
+Gbagada,Semi-Detached Duplex,5,6,358,2021,3,0,0,1,188260000
+Lekki Phase 1,Flat,2,1,166,2013,1,1,0,0,93780000
+Gbagada,Flat,2,3,166,1992,1,1,0,0,50960000
+Ojodu,Detached Duplex,8,8,727,2014,4,1,0,1,339750000
+Lekki Phase 1,Flat,2,3,124,2008,1,0,0,1,83770000
+Yaba,Semi-Detached Duplex,3,3,273,1998,2,0,0,0,97740000
+Ikorodu,Detached Duplex,6,7,505,1991,3,1,1,1,107190000
+Lekki,Bungalow,5,4,360,1996,2,0,0,1,145880000
+Ikoyi,Flat,1,1,122,1988,1,0,0,0,97050000
+Gbagada,Flat,3,2,186,2001,1,1,0,1,61700000
+Ikorodu,Semi-Detached Duplex,5,6,310,2010,2,0,0,1,56740000
+Victoria Island,Terrace,4,5,242,1989,2,0,0,0,173980000
+Ikoyi,Terrace,4,5,214,2016,1,0,0,0,269520000
+Lekki,Semi-Detached Duplex,3,2,214,1990,1,0,1,0,108300000
+Ikoyi,Flat,1,1,83,2017,0,0,0,1,90520000
+Magodo,Detached Duplex,7,6,516,2012,2,1,1,0,402520000
+Ikeja GRA,Flat,2,1,88,2017,1,0,0,0,49730000
+Ikorodu,Bungalow,4,4,393,2000,1,0,0,0,41060000
+Banana Island,Semi-Detached Duplex,7,7,382,1981,3,0,0,1,516050000
+Lekki Phase 1,Bungalow,4,5,277,2014,2,1,0,0,212470000
+Lekki,Flat,1,2,93,2009,1,0,0,1,39930000
+Ikeja,Flat,1,1,153,1993,2,1,0,1,52750000
+Yaba,Flat,2,2,197,1996,0,0,0,0,53790000
+Festac,Penthouse,2,3,211,1982,0,1,0,0,60880000
+Victoria Island,Semi-Detached Duplex,5,4,419,1998,3,0,0,0,372960000
+Festac,Semi-Detached Duplex,3,4,308,2023,2,0,0,1,102450000
+Ajah,Flat,2,2,198,1996,1,0,0,0,35920000
+Yaba,Terrace,4,4,240,1997,2,0,0,1,86370000
+Ikeja GRA,Flat,2,3,86,1997,2,0,0,1,40900000
+Ojodu,Semi-Detached Duplex,6,7,347,2010,3,0,0,1,114640000
+Ojodu,Detached Duplex,8,8,544,2014,2,0,0,1,232260000
+Ojodu,Bungalow,4,3,224,1982,2,0,0,1,43480000
+Lekki,Penthouse,6,7,453,2007,3,0,1,0,397610000
+Lekki Phase 1,Penthouse,6,6,374,2023,3,1,0,0,505050000
+Ajah,Terrace,4,5,324,2003,1,0,0,0,86410000
+Surulere,Flat,2,2,133,2022,1,1,0,1,51730000
+Lekki Phase 1,Terrace,6,5,311,1983,4,0,0,1,189570000
+Ajah,Semi-Detached Duplex,8,7,418,2010,3,1,0,1,185070000
+Ikoyi,Bungalow,3,2,152,2018,2,0,0,1,154260000
+Surulere,Flat,4,4,215,2016,2,0,0,0,74410000
+Banana Island,Bungalow,6,6,393,2023,3,0,0,1,711270000
+Lekki Phase 1,Detached Duplex,7,8,506,2019,2,0,1,1,637060000
+Ajah,Terrace,6,5,336,1981,3,1,0,1,87200000
+Gbagada,Penthouse,3,4,255,1996,1,1,0,0,127640000
+Banana Island,Semi-Detached Duplex,3,4,244,2008,0,0,0,1,472920000
+Ikeja GRA,Penthouse,4,4,301,1985,2,1,0,0,234030000
+Magodo,Flat,3,4,175,2023,1,1,0,1,92470000
+Ojodu,Penthouse,6,6,335,2022,3,0,1,0,169860000
+Ikeja GRA,Penthouse,4,3,330,2001,2,0,0,0,277630000
+Ikeja GRA,Bungalow,5,5,296,2000,3,0,0,1,176820000
+Gbagada,Semi-Detached Duplex,4,4,362,1989,1,1,0,0,103680000
+Lekki Phase 1,Flat,1,2,77,2016,2,1,0,0,55030000
+Banana Island,Detached Duplex,6,7,362,2002,3,1,0,1,804440000
+Festac,Flat,2,3,136,2006,2,0,0,1,34060000
+Surulere,Flat,2,3,134,1991,1,1,0,1,39000000
+Yaba,Terrace,3,2,197,1982,3,0,0,0,41980000
+Ikorodu,Bungalow,5,5,374,2001,3,1,0,1,57340000
+Ikeja GRA,Semi-Detached Duplex,7,7,384,2012,4,0,0,0,294470000
+Lekki Phase 1,Terrace,3,4,230,2007,1,1,0,1,180690000
+Lekki Phase 1,Flat,3,2,211,1982,1,1,0,0,102430000
+Festac,Bungalow,2,3,159,2017,0,1,0,1,42950000
+Ojodu,Flat,3,3,184,2006,0,1,1,1,44180000
+Ajah,Flat,1,2,93,2017,0,0,0,1,26640000
+Banana Island,Terrace,3,2,245,2004,1,0,0,1,345230000
+Gbagada,Flat,2,3,176,1984,2,1,0,1,53660000
+Banana Island,Bungalow,5,6,344,2007,2,1,0,1,709920000
+Lekki,Bungalow,3,2,231,1987,2,0,0,0,81830000
+Lekki Phase 1,Flat,2,3,68,2004,0,0,0,0,41230000
+Lekki,Detached Duplex,7,6,487,2004,2,0,0,1,341780000
+Ojodu,Semi-Detached Duplex,5,4,311,2019,2,0,0,0,95700000
+Ajah,Semi-Detached Duplex,4,4,241,2024,3,0,0,1,90700000
+Gbagada,Penthouse,3,3,210,2008,2,0,0,0,100530000
+Ikorodu,Terrace,3,2,304,2007,2,0,1,1,41750000
+Lekki,Semi-Detached Duplex,3,3,212,2017,2,0,0,1,108450000
+Festac,Bungalow,5,4,328,1989,3,0,0,1,64790000
+Ajah,Detached Duplex,7,8,578,2022,5,0,0,1,287310000
+Ikeja,Bungalow,4,3,217,1986,1,0,0,1,63860000
+Lekki,Flat,1,1,79,1982,1,1,0,1,28340000
+Ojodu,Semi-Detached Duplex,6,6,394,2004,2,0,0,1,121590000
+Ikeja GRA,Flat,2,3,84,2016,0,0,0,1,50550000
+Festac,Terrace,2,2,193,2021,0,0,0,1,55730000
+Ikeja GRA,Semi-Detached Duplex,2,2,229,2008,0,1,0,1,141970000
+Yaba,Flat,4,5,130,1990,2,0,0,1,48330000
+Victoria Island,Penthouse,5,5,337,2009,4,1,0,1,509660000
+Gbagada,Semi-Detached Duplex,5,5,303,2000,3,1,0,1,139320000
+Ajah,Detached Duplex,4,5,295,2024,2,1,0,1,140310000
+Banana Island,Terrace,3,2,301,2021,1,0,0,0,385200000
+Yaba,Flat,1,1,102,2014,1,0,0,0,35780000
+Ojodu,Flat,1,1,144,1993,1,0,0,0,28040000
+Ojodu,Terrace,4,3,259,1988,2,0,0,1,53560000
+Ikeja,Flat,1,2,90,2000,0,0,0,1,30160000
+Victoria Island,Detached Duplex,6,5,409,1980,2,1,0,1,378520000
+Ikoyi,Terrace,4,4,238,2016,2,1,0,0,295990000
+Yaba,Flat,2,1,165,1989,0,0,0,1,49690000
+Magodo,Flat,2,2,67,2012,1,0,0,0,25870000
+Ikeja,Detached Duplex,4,5,328,2008,0,1,1,1,213440000
+Gbagada,Flat,2,2,191,1989,1,1,0,0,53370000
+Ikorodu,Penthouse,6,7,469,1988,3,0,0,0,79440000
+Magodo,Semi-Detached Duplex,2,3,233,1983,2,0,0,1,76360000
+Ikorodu,Detached Duplex,7,8,453,1997,3,0,0,1,98410000
+Lekki Phase 1,Terrace,4,4,320,2008,1,1,0,0,227200000
+Ikeja GRA,Detached Duplex,6,5,439,1999,3,1,0,0,362440000
+Ikeja,Bungalow,3,2,244,2009,1,0,0,1,82000000
+Banana Island,Flat,1,2,105,1989,1,0,0,1,131070000
+Ikeja GRA,Terrace,3,3,280,1980,3,0,0,0,120350000
+Festac,Semi-Detached Duplex,3,3,204,2014,1,1,0,0,61370000
+Ajah,Semi-Detached Duplex,6,7,368,2016,3,0,0,1,136670000
+Ojodu,Flat,2,2,113,1988,0,0,0,1,24320000
+Ikoyi,Terrace,3,4,176,2003,1,0,0,1,172300000
+Ojodu,Semi-Detached Duplex,5,4,389,1985,0,0,0,0,81200000
+Lekki,Terrace,2,2,156,1989,1,1,0,1,71290000
+Ikeja GRA,Detached Duplex,6,6,499,1984,4,1,0,1,404000000
+Festac,Semi-Detached Duplex,5,6,227,2014,3,0,0,0,65720000
+Ikeja GRA,Penthouse,4,5,289,1985,2,1,0,1,239650000
+Ikeja,Flat,1,2,66,1991,0,1,0,1,21330000
+Ikeja GRA,Terrace,3,3,215,2007,1,0,0,0,118110000
+Ikoyi,Semi-Detached Duplex,4,3,269,2015,3,0,0,0,353110000
+Surulere,Penthouse,4,3,210,2000,1,0,1,0,86040000
+Surulere,Semi-Detached Duplex,5,6,388,1992,3,1,0,1,153340000
+Festac,Bungalow,3,3,195,2022,2,0,0,1,48580000
+Ikeja GRA,Flat,1,1,116,1999,1,1,0,0,59620000
+Magodo,Flat,3,4,144,1990,3,1,0,1,59910000
+Festac,Detached Duplex,4,3,307,2017,2,0,1,0,99740000
+Ajah,Bungalow,3,4,172,1985,2,0,0,1,39120000
+Magodo,Semi-Detached Duplex,7,8,402,1985,2,0,0,1,163860000
+Surulere,Flat,3,3,203,2001,2,1,0,1,65980000
+Yaba,Flat,2,2,211,2020,1,1,0,1,96240000
+Festac,Terrace,3,2,200,1988,1,0,0,1,36320000
+Banana Island,Detached Duplex,7,6,458,2024,3,0,0,1,1104660000
+Ojodu,Penthouse,6,7,326,2000,3,0,0,0,108710000
+Magodo,Semi-Detached Duplex,5,5,334,2018,2,1,0,1,247820000
+Surulere,Terrace,2,2,187,2012,0,1,0,0,56320000
+Yaba,Flat,3,3,215,2008,2,1,1,0,86380000
+Ikorodu,Detached Duplex,8,7,725,1989,2,0,0,1,125870000
+Ikeja,Semi-Detached Duplex,4,5,397,1983,2,1,0,1,166690000
+Victoria Island,Semi-Detached Duplex,6,7,402,2023,4,1,0,0,528190000
+Victoria Island,Flat,1,2,151,2006,1,0,0,1,124820000
+Lekki Phase 1,Terrace,3,4,263,1994,2,0,0,0,162120000
+Banana Island,Bungalow,5,4,353,1981,2,0,0,1,387700000
+Lekki,Semi-Detached Duplex,5,6,310,1998,3,1,0,0,188530000
+Banana Island,Detached Duplex,6,5,403,1996,3,0,0,1,750920000
+Festac,Flat,4,4,199,2006,3,0,0,1,48120000
+Banana Island,Flat,5,4,181,1982,3,1,0,0,185700000
+Magodo,Semi-Detached Duplex,6,5,418,1998,4,0,0,0,192640000
+Banana Island,Bungalow,3,3,345,2005,2,1,0,0,443020000
+Ikeja,Semi-Detached Duplex,5,5,307,1997,2,1,0,1,142480000
+Lekki Phase 1,Detached Duplex,4,5,325,2013,2,0,0,0,285260000
+Ikorodu,Semi-Detached Duplex,4,5,270,1988,1,0,0,0,28530000
+Ojodu,Flat,2,2,92,2002,0,1,0,1,23600000
+Ajah,Detached Duplex,8,8,581,2016,4,0,1,1,294310000
+Gbagada,Bungalow,4,4,310,2007,1,0,0,1,95070000
+Lekki,Terrace,3,3,322,1997,3,1,0,1,189100000
+Ikeja,Penthouse,6,7,341,1984,4,0,0,0,152680000
+Magodo,Semi-Detached Duplex,6,5,411,1988,3,0,0,1,187760000
+Ikoyi,Bungalow,3,3,259,2011,2,0,0,1,271310000
+Gbagada,Semi-Detached Duplex,6,7,341,2011,2,1,0,0,165940000
+Ikeja GRA,Flat,2,2,147,1987,2,0,0,0,59260000
+Ojodu,Bungalow,5,6,352,2004,3,0,1,0,87930000
+Gbagada,Detached Duplex,6,7,457,2003,3,0,0,1,233090000
+Ikorodu,Penthouse,4,4,235,2023,3,0,0,0,50770000
+Lekki,Detached Duplex,4,3,291,2001,2,0,0,0,163510000
+Yaba,Terrace,3,3,158,2001,2,1,0,0,67300000
+Gbagada,Semi-Detached Duplex,5,6,336,2019,2,0,0,1,161330000
+Gbagada,Terrace,3,3,183,1984,2,0,0,1,47360000
+Ikeja GRA,Bungalow,2,3,144,2023,1,0,0,1,86340000
+Ikeja,Flat,1,1,158,2016,0,0,0,1,58320000
+Gbagada,Flat,3,3,139,2019,3,0,0,0,56970000
+Magodo,Semi-Detached Duplex,4,5,292,1995,2,1,0,1,148940000
+Ajah,Semi-Detached Duplex,4,3,314,2001,3,0,0,0,88130000
+Ojodu,Bungalow,3,3,201,1995,2,0,0,0,41100000
+Yaba,Bungalow,4,5,328,2022,2,0,0,1,153800000
+Yaba,Terrace,2,2,199,2005,1,1,0,1,84110000
+Festac,Terrace,2,1,229,2006,1,0,0,0,44840000
+Gbagada,Bungalow,2,3,162,2010,2,1,0,1,59480000
+Lekki,Penthouse,4,3,302,2025,3,1,0,0,249270000
+Yaba,Terrace,4,4,312,1981,2,1,0,0,118160000
+Ikeja,Flat,2,1,99,2019,0,0,0,1,33960000
+Ikeja,Bungalow,3,3,219,1999,0,0,0,1,67300000
+Banana Island,Flat,2,1,107,1995,1,0,0,1,138380000
+Victoria Island,Flat,4,4,195,1989,3,0,0,1,128360000
+Surulere,Flat,1,1,96,2018,0,0,0,0,28740000
+Ikeja,Semi-Detached Duplex,4,5,343,2008,1,1,0,1,173280000
+Victoria Island,Bungalow,6,5,397,2016,3,1,0,1,436880000
+Magodo,Flat,2,2,81,2016,1,0,0,0,30390000
+Victoria Island,Semi-Detached Duplex,6,6,405,2018,2,0,0,0,458390000
+Ikeja,Terrace,4,4,285,1995,3,1,0,1,101070000
+Ojodu,Terrace,5,6,296,1987,2,0,0,1,67580000
+Ikeja,Flat,1,1,155,1984,1,0,0,0,33550000
+Ikorodu,Detached Duplex,7,8,498,2017,2,1,0,1,137170000
+Surulere,Detached Duplex,8,9,585,2004,4,0,0,1,323190000
+Ajah,Flat,3,3,154,1982,2,0,0,1,30230000
+Ikeja GRA,Detached Duplex,8,7,721,2024,5,0,0,1,734430000
+Ikeja GRA,Terrace,3,3,174,2005,1,1,0,1,114690000
+Ikeja GRA,Flat,1,1,94,1986,0,1,0,1,45100000
+Ikeja GRA,Terrace,3,3,259,1981,2,1,0,1,150290000
+Magodo,Semi-Detached Duplex,5,5,417,1998,3,0,0,1,207500000
+Ojodu,Flat,3,4,219,2009,2,1,0,1,58660000
+Ikorodu,Semi-Detached Duplex,6,5,348,1995,4,0,1,0,62960000
+Banana Island,Flat,1,1,85,1982,0,0,0,1,74550000
+Ikeja,Flat,2,2,150,2022,0,1,0,1,66650000
+Yaba,Penthouse,3,4,251,1987,2,0,0,0,115870000
+Gbagada,Flat,3,4,184,2001,1,1,0,1,62760000
+Ikorodu,Penthouse,4,3,212,1991,1,1,1,1,46650000
+Lekki Phase 1,Detached Duplex,6,6,340,2023,2,0,0,0,347840000
+Ikeja,Semi-Detached Duplex,5,6,261,2007,4,1,0,1,148140000
+Lekki Phase 1,Detached Duplex,8,8,666,2022,4,0,0,1,852540000
+Magodo,Flat,2,2,192,1991,0,1,0,1,77900000
+Lekki,Detached Duplex,6,5,417,2002,4,1,0,0,261730000
+Surulere,Terrace,3,3,196,2014,0,0,0,1,64800000
+Festac,Semi-Detached Duplex,4,5,283,1997,2,1,0,0,90060000
+Ikoyi,Flat,1,2,89,1997,0,0,0,0,63310000
+Banana Island,Detached Duplex,8,8,711,1989,5,0,0,0,1274170000
+Ikorodu,Flat,1,1,94,2007,1,1,0,1,12160000
+Ikorodu,Flat,3,3,177,1994,2,0,0,0,19100000
+Ikoyi,Terrace,5,6,272,1992,3,1,0,0,302930000
+Magodo,Flat,3,2,132,2016,0,0,0,1,51240000
+Ikorodu,Terrace,2,3,201,2023,0,0,0,0,30460000
+Magodo,Detached Duplex,6,5,367,1992,3,0,0,1,186360000
+Lekki,Flat,3,4,167,1992,2,1,0,1,82460000
+Yaba,Semi-Detached Duplex,3,2,228,2013,1,0,0,1,105740000
+Ojodu,Detached Duplex,8,7,676,2015,4,1,1,0,313200000
+Lekki,Semi-Detached Duplex,6,7,361,1986,2,1,0,1,216090000
+Festac,Flat,2,3,113,1982,1,1,0,0,20710000
+Ikoyi,Semi-Detached Duplex,6,7,351,1983,4,0,0,0,420030000
+Banana Island,Penthouse,5,4,396,2019,3,1,0,0,1054830000
+Festac,Flat,2,2,69,2023,2,1,0,1,19470000
+Yaba,Semi-Detached Duplex,5,6,353,1997,3,1,0,0,160570000
+Lekki,Bungalow,5,6,301,2019,3,1,0,1,204560000
+Ikeja GRA,Detached Duplex,8,9,651,1986,6,1,1,1,656090000
+Magodo,Detached Duplex,8,9,606,2016,3,1,0,1,465380000
+Festac,Flat,1,1,142,1987,0,0,0,1,22320000
+Gbagada,Semi-Detached Duplex,5,6,402,1986,3,1,0,0,159930000
+Victoria Island,Penthouse,5,6,356,2002,3,0,1,1,565900000
+Banana Island,Flat,2,1,171,1980,0,1,0,0,154940000
+Ikeja,Flat,2,1,213,2009,2,0,0,1,73440000
+Banana Island,Flat,3,2,166,1981,2,1,0,0,192730000
+Lekki,Flat,2,2,129,2013,2,0,0,0,57400000
+Ojodu,Terrace,2,2,155,2001,1,0,0,1,31850000
+Lekki,Flat,1,1,155,2022,0,0,0,1,77540000
+Banana Island,Flat,1,2,73,1995,1,0,0,0,86500000
+Ikoyi,Terrace,5,5,319,1990,3,1,1,1,441860000
+Banana Island,Semi-Detached Duplex,5,5,394,2021,4,0,0,1,820500000
+Ikeja,Detached Duplex,8,9,653,2015,4,1,1,1,584090000
+Lekki Phase 1,Terrace,5,5,262,2005,2,1,0,1,186530000
+Yaba,Terrace,2,1,216,2009,1,0,0,1,80760000
+Ikoyi,Semi-Detached Duplex,4,3,293,2010,4,0,0,0,367100000
+Ikorodu,Semi-Detached Duplex,3,4,244,2005,1,0,0,1,40550000
+Lekki Phase 1,Flat,3,4,178,2019,0,0,0,1,134620000
+Victoria Island,Semi-Detached Duplex,6,7,399,2017,3,1,0,1,559280000
+Ojodu,Semi-Detached Duplex,3,2,211,2008,0,0,0,0,57340000
+Lekki Phase 1,Terrace,4,4,281,1987,2,1,0,0,179760000
+Yaba,Semi-Detached Duplex,6,6,416,1986,2,1,1,1,197410000
+Magodo,Flat,1,1,66,2020,0,0,0,1,23490000
+Ikoyi,Semi-Detached Duplex,2,3,200,1987,1,0,0,1,191160000
+Ojodu,Terrace,4,4,307,1993,2,0,0,1,66300000
+Surulere,Terrace,4,5,239,2001,1,0,0,0,73210000
+Ikeja GRA,Semi-Detached Duplex,5,4,297,2018,2,0,0,0,242280000
+Surulere,Semi-Detached Duplex,5,4,329,2024,1,1,0,0,146000000
+Festac,Terrace,5,6,320,2006,3,0,0,1,106790000
+Ikeja GRA,Detached Duplex,7,8,410,2007,2,0,0,0,309000000
+Yaba,Flat,2,2,146,2003,3,1,0,1,54380000
+Yaba,Flat,3,2,194,2002,1,0,0,0,63890000
+Ikoyi,Flat,2,1,154,1993,1,0,0,1,111410000
+Gbagada,Semi-Detached Duplex,7,7,419,1991,5,0,0,1,185510000
+Festac,Detached Duplex,8,8,514,2008,4,0,0,0,198510000
+Lekki,Bungalow,6,7,361,2006,3,0,0,1,169360000
+Festac,Terrace,4,4,227,1991,3,1,0,0,51450000
+Magodo,Bungalow,5,6,344,1985,2,1,0,1,136520000
+Ikeja,Flat,2,2,67,2019,1,0,0,1,26070000
+Ikoyi,Flat,3,3,209,2003,0,1,0,0,186580000
+Banana Island,Semi-Detached Duplex,7,7,395,2011,5,1,0,0,939880000
+Lekki Phase 1,Terrace,5,4,317,1995,2,0,0,1,224190000
+Magodo,Penthouse,6,6,371,2007,2,0,1,0,254350000
+Gbagada,Flat,2,1,190,2000,1,0,0,1,61950000
+Ikoyi,Flat,2,2,93,1989,2,1,0,1,84480000
+Magodo,Flat,3,2,205,1991,0,0,0,1,65990000
+Yaba,Semi-Detached Duplex,3,4,279,1993,1,0,0,1,117990000
+Lekki,Flat,2,1,178,2025,0,1,0,1,85600000
+Ikeja GRA,Semi-Detached Duplex,5,4,283,2007,4,0,0,1,190650000
+Magodo,Flat,2,1,128,1984,2,0,0,1,37270000
+Lekki Phase 1,Detached Duplex,6,7,486,2019,3,0,0,0,552740000
+Ajah,Bungalow,5,6,381,1987,2,0,0,0,83250000
+Gbagada,Penthouse,5,4,259,2014,2,0,0,1,139650000
+Yaba,Flat,3,4,175,2016,2,1,0,1,91970000
+Ikeja GRA,Detached Duplex,6,7,397,1994,3,1,0,1,342230000
+Gbagada,Terrace,3,3,202,1980,2,0,0,1,49000000
+Ikorodu,Flat,3,2,186,1995,2,0,0,0,20540000
+Gbagada,Detached Duplex,8,9,510,2008,4,0,1,0,283870000
+Victoria Island,Flat,1,1,143,2024,0,1,0,1,149060000
+Ikoyi,Flat,2,1,149,2005,1,0,0,1,127660000
+Gbagada,Terrace,3,2,185,1987,2,0,0,0,52350000
+Festac,Semi-Detached Duplex,3,2,213,1994,2,1,0,0,49670000
+Ajah,Semi-Detached Duplex,4,4,318,2013,1,1,0,0,96440000
+Gbagada,Semi-Detached Duplex,3,3,291,1993,1,0,1,0,99020000
+Lekki,Detached Duplex,8,7,582,2007,4,0,0,1,414420000
+Ikeja,Flat,2,2,118,2000,2,0,0,0,35920000
+Gbagada,Terrace,3,2,155,1995,1,1,0,1,44180000
+Yaba,Terrace,4,4,190,2017,1,0,1,0,81030000
+Victoria Island,Terrace,4,4,293,2012,1,0,1,0,272410000
+Festac,Flat,1,2,82,2002,1,0,0,1,17020000
+Ikeja,Flat,1,2,90,2017,0,0,0,0,29800000
+Ikeja GRA,Semi-Detached Duplex,5,6,380,1981,3,0,0,1,209170000
+Ikeja,Semi-Detached Duplex,5,5,345,1990,2,1,0,1,168650000
+Lekki Phase 1,Bungalow,2,2,158,2009,0,0,1,1,99700000
+Ikeja,Terrace,6,7,279,1984,2,1,0,0,101320000
+Lekki Phase 1,Flat,1,2,74,2019,1,0,0,0,52390000
+Lekki,Semi-Detached Duplex,6,7,417,1984,3,1,0,0,207750000
+Ikorodu,Flat,2,2,139,1988,1,0,0,1,15920000
+Ikeja GRA,Flat,1,1,92,1986,0,0,0,1,33490000
+Lekki Phase 1,Terrace,3,2,164,1986,0,0,0,1,86800000
+Ikeja,Terrace,3,4,197,1984,3,1,0,0,59140000
+Ojodu,Flat,1,2,146,1983,0,1,0,1,29640000
+Ikeja,Penthouse,2,1,193,2005,1,0,1,0,87220000
+Ojodu,Terrace,5,4,330,1991,3,0,0,0,74450000
+Ojodu,Terrace,4,5,278,1985,2,1,0,1,76340000
+Ikorodu,Detached Duplex,4,4,343,2014,2,1,1,1,68960000
+Ikeja,Penthouse,5,5,394,2000,4,0,1,0,230910000
+Ikeja GRA,Penthouse,5,6,405,2000,1,0,1,0,338800000
+Magodo,Flat,2,2,122,1999,2,1,0,0,41620000
+Ikoyi,Terrace,3,2,223,1993,1,0,0,1,187020000
+Yaba,Flat,2,3,88,2015,0,1,0,1,37540000
+Banana Island,Detached Duplex,8,8,705,2007,3,1,0,1,1904850000
+Gbagada,Detached Duplex,8,7,710,1994,5,0,0,0,332270000
+Ikorodu,Bungalow,2,2,209,2012,2,0,0,0,24090000
+Ojodu,Semi-Detached Duplex,4,4,305,2021,4,0,0,1,108160000
+Ajah,Semi-Detached Duplex,5,4,388,1987,2,0,1,1,120150000
+Surulere,Flat,1,2,64,2000,1,1,0,1,19910000
+Yaba,Flat,4,4,205,2011,1,0,0,0,74090000
+Ikeja GRA,Semi-Detached Duplex,3,4,254,1998,1,0,0,0,115320000
+Lekki Phase 1,Detached Duplex,8,7,541,2005,4,0,0,1,507080000
+Ojodu,Semi-Detached Duplex,6,6,402,1984,3,1,0,1,99520000
+Ojodu,Bungalow,3,3,198,2022,2,1,0,1,63340000
+Victoria Island,Flat,3,4,158,2014,2,1,0,1,158170000
+Lekki Phase 1,Terrace,2,2,172,1983,0,1,0,0,92570000
+Banana Island,Flat,1,2,113,1990,0,0,0,1,122450000
+Surulere,Flat,3,4,177,2012,2,0,0,1,58960000
+Victoria Island,Detached Duplex,8,8,669,2003,6,1,0,1,1191190000
+Gbagada,Terrace,2,3,179,2001,2,1,1,1,65390000
+Ikeja,Flat,3,3,213,1993,1,0,0,1,73370000
+Magodo,Detached Duplex,8,9,749,1985,3,1,1,1,409990000
+Festac,Flat,3,4,172,1996,3,1,0,1,40620000
+Ojodu,Penthouse,6,5,373,1991,2,0,0,1,109910000
+Ikoyi,Semi-Detached Duplex,4,5,317,2001,2,0,0,1,378680000
+Ajah,Terrace,5,5,337,1981,3,1,0,1,97650000
+Ikeja,Penthouse,7,8,432,1998,5,0,0,1,258420000
+Ikorodu,Flat,2,2,178,1990,2,0,0,1,20990000
+Ikorodu,Flat,1,2,62,2003,1,1,0,1,7730000
+Magodo,Penthouse,6,7,425,2013,3,1,1,0,355530000
+Ikeja,Bungalow,4,4,313,1994,1,0,0,1,101290000
+Ikorodu,Detached Duplex,5,6,335,2015,2,0,1,1,75970000
+Magodo,Flat,2,2,154,2013,1,0,1,1,66760000
+Lekki,Terrace,5,4,318,2003,2,0,0,1,154560000
+Lekki,Semi-Detached Duplex,4,4,343,2000,3,0,0,0,162260000
+Surulere,Flat,2,3,103,2021,1,0,0,1,39910000
+Magodo,Flat,3,3,178,1991,2,1,1,1,79800000
+Gbagada,Semi-Detached Duplex,3,2,250,1991,0,1,0,1,93890000
+Ajah,Bungalow,4,5,352,2006,1,0,0,1,86040000
+Ikeja GRA,Terrace,4,3,325,2005,3,0,0,1,202020000
+Victoria Island,Bungalow,6,7,392,2010,3,1,0,1,400460000
+Yaba,Terrace,3,4,232,1989,2,1,0,0,66290000
+Ojodu,Flat,3,2,204,2009,2,0,0,1,57240000
+Gbagada,Penthouse,5,6,326,2019,1,0,1,0,192610000
+Surulere,Flat,2,3,145,2019,0,1,0,1,47490000
+Ikoyi,Bungalow,5,5,335,2010,2,0,0,1,340220000
+Ikeja GRA,Flat,3,4,181,2007,2,0,0,1,104820000
+Gbagada,Flat,2,2,182,2013,1,0,0,0,61170000
+Victoria Island,Detached Duplex,8,9,600,2005,4,1,0,1,960310000
+Victoria Island,Detached Duplex,8,7,686,1984,5,1,0,1,786930000
+Ajah,Flat,3,2,216,2013,2,1,0,1,73460000
+Ajah,Detached Duplex,8,7,641,1998,4,0,1,1,262170000
+Ikoyi,Flat,2,1,165,1981,1,0,0,0,106680000
+Yaba,Bungalow,2,2,173,2022,2,1,0,0,66240000
+Victoria Island,Penthouse,6,5,395,2003,3,0,0,1,614990000
+Ojodu,Flat,3,4,93,2019,1,1,0,0,26430000
+Ikeja GRA,Penthouse,5,6,388,1994,3,1,1,0,422970000
+Ikeja GRA,Detached Duplex,8,7,499,2005,4,0,0,1,478840000
+Lekki,Penthouse,5,5,384,1985,2,1,1,1,298460000
+Gbagada,Flat,2,1,163,2019,2,1,0,1,63740000
+Ajah,Terrace,2,2,157,2025,2,1,0,1,51100000
+Magodo,Flat,1,2,79,2016,1,1,0,1,34530000
+Ikorodu,Bungalow,5,5,247,2006,3,0,0,0,31280000
+Yaba,Terrace,2,1,156,1981,1,1,0,1,47740000
+Gbagada,Detached Duplex,8,7,626,2000,5,0,0,1,309010000
+Surulere,Terrace,4,5,283,1987,2,0,0,1,67430000
+Ikeja,Terrace,3,4,176,1983,2,1,0,0,61700000
+Lekki Phase 1,Bungalow,5,5,278,2019,3,0,0,1,204450000
+Ajah,Flat,3,4,157,1995,1,1,0,1,39730000
+Ikeja GRA,Terrace,2,3,197,1997,1,1,0,0,116920000
+Surulere,Flat,2,2,184,1983,0,0,0,0,34740000
+Ikorodu,Semi-Detached Duplex,2,1,280,2017,1,0,0,1,46150000
+Ikorodu,Semi-Detached Duplex,4,5,310,2003,1,1,0,1,58370000
+Magodo,Detached Duplex,7,8,466,1980,4,1,0,1,250970000
+Ikeja GRA,Detached Duplex,8,9,425,2022,5,0,0,1,375320000
+Banana Island,Semi-Detached Duplex,3,4,203,2022,2,1,0,1,496620000
+Ojodu,Detached Duplex,6,6,485,1982,2,0,0,1,129370000
+Ikeja GRA,Semi-Detached Duplex,4,4,313,2019,2,0,1,1,262500000
+Ikeja,Semi-Detached Duplex,3,3,321,1992,2,0,0,1,111340000
+Ojodu,Detached Duplex,8,8,707,1984,4,0,0,0,217840000
+Lekki,Flat,1,1,79,2020,0,1,0,1,37150000
+Magodo,Detached Duplex,5,4,344,1981,1,0,1,1,169470000
+Lekki Phase 1,Terrace,4,4,276,1992,2,0,0,0,165900000
+Ikorodu,Flat,2,1,98,2022,1,1,0,1,15430000
+Gbagada,Semi-Detached Duplex,3,2,248,1997,4,1,0,0,96160000
+Yaba,Bungalow,3,4,150,2018,0,1,0,1,66970000
+Ajah,Semi-Detached Duplex,3,3,248,2020,1,0,0,1,84700000
+Banana Island,Semi-Detached Duplex,7,8,393,1991,2,1,0,1,798520000
+Yaba,Terrace,5,5,312,2022,2,0,0,1,147260000
+Gbagada,Terrace,4,4,193,1994,2,0,0,0,58940000
+Yaba,Semi-Detached Duplex,2,3,233,2013,1,1,0,1,106800000
+Gbagada,Semi-Detached Duplex,5,6,376,2001,2,0,0,0,122540000
+Surulere,Penthouse,2,2,252,2019,0,0,0,1,116960000
+Ikoyi,Flat,1,1,97,1980,1,1,0,0,68580000
+Ajah,Terrace,3,3,324,1998,2,1,0,0,86290000
+Surulere,Terrace,3,2,182,1989,2,1,0,1,52570000
+Lekki,Bungalow,4,4,317,2007,1,1,0,1,165070000
+Ajah,Detached Duplex,8,7,640,2023,4,0,0,0,291920000
+Ikoyi,Flat,1,2,145,2013,0,1,0,1,176160000
+Ojodu,Bungalow,5,5,355,2001,3,0,0,1,80160000
+Gbagada,Flat,1,1,61,1982,1,0,0,0,11540000
+Magodo,Detached Duplex,5,6,393,1988,3,1,0,1,240720000
+Lekki,Flat,4,5,216,1999,1,1,0,1,102600000
+Yaba,Semi-Detached Duplex,2,2,212,2013,1,1,0,1,114640000
+Banana Island,Terrace,3,3,205,1993,2,0,0,0,273620000
+Ajah,Flat,2,2,115,2018,0,0,0,0,27920000
+Banana Island,Detached Duplex,6,7,475,1993,3,0,0,1,705510000
+Ikoyi,Detached Duplex,8,8,582,2024,3,1,1,0,1486250000
+Festac,Terrace,3,3,182,2003,1,1,0,0,42120000
+Victoria Island,Penthouse,5,4,372,2023,3,0,0,1,554940000
+Ikoyi,Semi-Detached Duplex,2,1,209,1989,1,0,0,1,168120000
+Lekki,Bungalow,4,4,260,1990,1,0,0,1,91360000
+Ikoyi,Penthouse,3,2,285,2021,0,0,1,0,399080000
+Ojodu,Flat,1,1,70,1999,0,0,0,0,12220000
+Lekki,Flat,2,1,126,2013,0,0,0,1,50360000
+Festac,Bungalow,2,2,133,2020,0,1,0,1,32710000
+Ikoyi,Terrace,1,1,150,1982,0,1,0,0,95650000
+Surulere,Detached Duplex,4,4,337,1985,4,0,0,0,111700000
+Ikorodu,Flat,1,1,87,2001,0,1,0,0,11290000
+Surulere,Terrace,4,3,199,2015,2,0,0,1,67320000
+Ikorodu,Flat,1,2,76,1984,0,0,0,1,7260000
+Ajah,Flat,3,2,188,1989,1,0,0,1,44770000
+Ikeja GRA,Terrace,4,5,262,1993,3,1,0,0,155730000
+Ikeja GRA,Flat,4,3,191,2010,2,0,0,0,94730000
+Ikoyi,Terrace,4,5,235,2009,2,1,0,1,296510000
+Yaba,Bungalow,6,5,376,2001,3,0,0,1,136450000
+Ojodu,Semi-Detached Duplex,5,5,358,2013,3,1,0,1,118370000
+Surulere,Detached Duplex,7,6,540,2003,3,0,0,0,222660000
+Gbagada,Semi-Detached Duplex,7,6,418,1992,5,0,0,0,149650000
+Banana Island,Semi-Detached Duplex,6,5,419,2024,3,0,0,1,896540000
+Banana Island,Terrace,4,3,229,2022,2,1,0,0,378140000
+Ajah,Flat,1,1,83,1991,0,1,0,0,16140000
+Ikorodu,Flat,2,1,117,2011,1,0,0,1,13830000
+Gbagada,Semi-Detached Duplex,4,5,265,2012,3,0,0,0,112000000
+Yaba,Detached Duplex,8,7,585,2022,3,0,0,0,353060000
+Ikoyi,Flat,3,2,204,1999,1,0,0,1,185310000
+Ojodu,Penthouse,3,2,189,2009,1,1,0,1,84080000
+Lekki Phase 1,Detached Duplex,8,7,648,1992,4,1,1,1,730400000
+Lekki Phase 1,Semi-Detached Duplex,3,2,285,2001,2,0,0,1,183530000
+Victoria Island,Detached Duplex,5,4,374,2013,2,0,0,1,437350000
+Banana Island,Bungalow,3,4,194,1995,1,0,0,1,217160000
+Ikeja GRA,Terrace,4,3,226,2015,2,0,0,0,129590000
+Surulere,Penthouse,6,5,372,2000,3,0,0,1,158260000
+Ikeja,Penthouse,3,2,229,1997,2,0,0,1,116730000
+Festac,Terrace,3,2,257,1980,3,0,0,0,45360000
+Banana Island,Detached Duplex,6,5,370,2009,2,1,0,1,938340000
+Yaba,Detached Duplex,5,6,346,1984,2,1,0,1,167880000
+Ikoyi,Flat,3,2,132,2010,1,1,0,1,147030000
+Ojodu,Bungalow,5,5,366,1998,4,1,0,1,94750000
+Ikeja GRA,Flat,4,5,214,1990,2,1,0,1,122260000
+Ikoyi,Bungalow,3,3,221,1998,2,0,0,1,201610000
+Yaba,Flat,3,2,216,2002,1,0,0,1,67650000
+Banana Island,Detached Duplex,6,7,412,1994,4,1,0,1,956850000
+Ikeja GRA,Detached Duplex,7,8,420,2002,4,0,0,1,407940000
+Ajah,Semi-Detached Duplex,5,6,263,2008,3,0,0,1,99650000
+Gbagada,Detached Duplex,8,7,693,2005,3,1,0,1,354610000
+Lekki,Flat,4,4,209,2010,1,1,0,1,117770000
+Yaba,Bungalow,3,3,211,1984,1,0,0,0,53410000
+Ojodu,Terrace,5,5,293,2023,2,1,0,0,105760000
+Gbagada,Semi-Detached Duplex,2,3,202,1991,0,0,0,1,65690000
+Gbagada,Flat,3,3,203,2005,1,1,0,1,77590000
+Gbagada,Detached Duplex,6,5,414,2000,4,0,0,0,173020000
+Gbagada,Terrace,3,2,212,2008,1,0,0,0,64950000
+Gbagada,Terrace,2,1,185,1986,0,0,0,0,42630000
+Victoria Island,Semi-Detached Duplex,4,4,286,2016,2,0,0,1,309070000
+Ojodu,Flat,4,4,201,2013,1,1,0,0,60780000
+Magodo,Flat,3,3,179,1980,1,1,0,0,56280000
+Magodo,Detached Duplex,8,9,671,2006,4,0,0,0,451270000
+Ikorodu,Semi-Detached Duplex,6,7,365,2019,4,1,0,1,82770000
+Surulere,Flat,3,2,183,1991,2,0,0,0,44350000
+Magodo,Flat,2,2,204,1982,1,1,0,0,64350000
+Victoria Island,Bungalow,6,6,355,2008,3,0,0,0,344320000
+Gbagada,Flat,4,3,192,1984,2,0,0,1,50480000
+Ojodu,Bungalow,5,6,302,1998,3,1,0,0,79620000
+Ikorodu,Flat,4,5,212,2010,2,0,0,0,29550000
+Lekki,Detached Duplex,4,5,311,2022,3,0,1,1,256660000
+Ojodu,Detached Duplex,6,5,320,1986,4,1,1,1,120850000
+Ajah,Penthouse,5,6,330,2023,1,0,0,0,153050000
+Ajah,Flat,3,3,144,1981,2,0,0,1,33010000
+Festac,Terrace,4,5,323,1984,2,0,0,1,68940000
+Surulere,Detached Duplex,4,5,342,2015,2,0,0,0,144390000
+Ikorodu,Semi-Detached Duplex,5,5,367,2008,2,0,0,1,61850000
+Ikeja,Semi-Detached Duplex,3,3,216,2012,2,0,0,1,112500000
+Lekki,Detached Duplex,8,8,677,1985,5,1,0,1,450370000
+Banana Island,Detached Duplex,8,9,595,1995,4,0,1,0,1278490000
+Ikorodu,Flat,1,1,120,2008,1,0,0,0,14690000
+Lekki,Flat,4,5,185,2019,2,1,1,0,122750000
+Gbagada,Semi-Detached Duplex,6,6,255,2006,3,0,0,1,100640000
+Ikoyi,Detached Duplex,6,6,340,2009,3,1,1,1,561380000
+Magodo,Flat,3,3,173,1989,2,0,0,1,55220000
+Lekki,Flat,1,2,85,1983,1,0,0,0,26290000
+Yaba,Flat,3,4,194,2024,3,1,0,0,102940000
+Ikoyi,Bungalow,5,5,297,1993,2,0,0,1,271880000
+Gbagada,Semi-Detached Duplex,5,4,375,2016,2,0,1,0,180650000
+Ikorodu,Semi-Detached Duplex,4,5,237,2017,2,1,0,1,49450000
+Magodo,Flat,2,1,148,2006,1,0,0,1,53270000
+Ajah,Bungalow,2,1,130,1982,0,0,0,1,24010000
+Ikeja,Flat,2,2,128,2016,1,0,0,1,47970000
+Magodo,Semi-Detached Duplex,5,4,268,1991,2,1,0,0,121350000
+Ajah,Semi-Detached Duplex,7,6,418,2011,3,1,0,0,162700000
+Lekki Phase 1,Semi-Detached Duplex,6,6,382,2010,4,1,0,0,388090000
+Gbagada,Detached Duplex,8,7,732,2025,4,0,0,0,477870000
+Magodo,Terrace,2,2,173,1987,1,0,0,0,55590000
+Victoria Island,Detached Duplex,8,9,610,1987,3,1,1,0,910450000
+Gbagada,Penthouse,7,8,493,1986,3,0,0,1,276140000
+Magodo,Flat,3,4,118,1991,1,0,0,0,40800000
+Victoria Island,Flat,2,3,128,1980,1,0,0,1,81490000
+Magodo,Flat,1,1,140,1986,2,1,1,1,51340000
+Magodo,Semi-Detached Duplex,5,6,377,2009,3,1,0,1,280150000
+Lekki,Flat,1,1,106,1995,1,1,0,0,40580000
+Ikorodu,Semi-Detached Duplex,3,2,278,2019,2,1,0,1,45700000
+Yaba,Semi-Detached Duplex,2,3,253,1981,0,1,0,0,85480000
+Yaba,Terrace,3,2,163,2009,2,0,0,0,64040000
+Yaba,Penthouse,7,7,493,1981,4,1,0,1,302260000
+Ajah,Terrace,4,5,302,1986,3,1,0,1,79280000
+Banana Island,Flat,1,1,110,2023,0,1,0,0,170580000
+Magodo,Terrace,3,3,199,1988,1,0,0,1,77780000
+Ikeja GRA,Semi-Detached Duplex,5,5,343,2013,3,0,0,0,219520000
+Lekki,Flat,1,1,127,2000,1,1,0,0,56510000
+Ikorodu,Semi-Detached Duplex,6,6,396,2009,3,0,0,1,71550000
+Gbagada,Terrace,2,2,235,2012,2,0,0,1,79650000
+Ajah,Detached Duplex,6,7,373,1981,3,0,0,0,108600000
+Yaba,Flat,3,2,137,1999,1,1,0,0,46000000
+Ikeja GRA,Semi-Detached Duplex,3,3,240,2018,1,1,1,0,201200000
+Yaba,Detached Duplex,7,8,459,1991,4,0,0,1,212950000
+Ikeja GRA,Flat,2,2,150,2006,0,0,0,1,68920000
+Ikeja,Bungalow,4,5,257,1990,1,1,0,0,96810000
+Ikeja,Detached Duplex,5,5,363,1987,3,1,0,0,181540000
+Surulere,Terrace,4,4,316,1999,3,0,0,0,111030000
+Ojodu,Flat,3,3,201,2010,1,0,0,1,45860000
+Ikoyi,Flat,2,1,64,1990,2,1,1,0,63030000
+Gbagada,Detached Duplex,4,4,307,2012,2,1,0,1,166010000
+Lekki,Penthouse,4,4,287,2013,3,0,0,1,235440000
+Lekki,Detached Duplex,4,5,411,2017,1,0,1,0,339620000
+Lekki Phase 1,Terrace,4,3,291,2018,3,1,0,1,239740000
+Ajah,Semi-Detached Duplex,3,4,332,1990,3,1,0,1,91390000
+Ajah,Semi-Detached Duplex,4,3,288,2003,0,0,0,1,70130000
+Ikeja GRA,Detached Duplex,8,7,690,1984,5,1,0,0,472270000
+Ikorodu,Semi-Detached Duplex,5,5,351,2022,2,0,0,1,61480000
+Ikeja GRA,Semi-Detached Duplex,4,5,303,1986,2,1,0,1,179760000
+Gbagada,Flat,2,1,148,2024,2,1,0,1,60330000
+Lekki Phase 1,Terrace,5,4,291,1996,3,1,0,1,209900000
+Gbagada,Penthouse,3,3,244,2008,2,1,0,0,126970000
+Ikeja GRA,Semi-Detached Duplex,5,4,379,1994,2,0,0,0,238540000
+Lekki Phase 1,Flat,4,4,163,1980,2,0,0,1,82200000
+Victoria Island,Flat,2,2,200,1985,1,0,0,1,130410000
+Ajah,Flat,3,4,123,1986,1,0,0,0,31260000
+Gbagada,Semi-Detached Duplex,5,5,269,1991,1,0,0,0,80950000
+Magodo,Flat,3,2,170,2011,2,1,0,1,78940000
+Lekki Phase 1,Detached Duplex,6,7,501,2017,4,1,0,0,570980000
+Ikeja,Semi-Detached Duplex,7,8,388,2019,3,0,0,1,248370000
+Ikoyi,Detached Duplex,8,7,479,1999,4,0,0,0,607270000
+Ajah,Bungalow,2,2,191,1980,3,1,0,0,37860000
+Lekki,Flat,1,2,130,1988,0,0,0,1,45120000
+Ajah,Detached Duplex,5,4,299,1982,2,0,0,1,88420000
+Lekki Phase 1,Flat,3,4,135,2021,3,1,0,1,125440000
+Gbagada,Flat,3,2,114,1981,2,1,0,0,27370000
+Surulere,Terrace,4,3,184,2023,2,0,0,1,71710000
+Magodo,Semi-Detached Duplex,3,4,256,1981,2,0,0,0,99360000
+Victoria Island,Flat,1,2,85,2000,1,0,0,1,70390000
+Festac,Flat,4,5,211,2011,1,0,0,0,53410000
+Ikoyi,Detached Duplex,8,8,565,1990,5,0,0,0,665780000
+Gbagada,Semi-Detached Duplex,5,5,364,2002,2,1,0,0,157190000
+Yaba,Detached Duplex,6,5,484,2025,2,1,1,1,370020000
+Ojodu,Flat,1,1,78,1987,1,1,0,1,16680000
+Lekki,Detached Duplex,6,5,400,1987,4,1,0,0,250950000
+Victoria Island,Flat,3,2,189,1980,1,1,0,0,132140000
+Ajah,Detached Duplex,8,7,598,2008,3,0,1,1,309950000
+Ikorodu,Detached Duplex,7,8,461,2017,2,1,0,1,112720000
+Lekki,Bungalow,3,2,207,2006,2,0,0,1,81670000
+Ojodu,Penthouse,6,6,432,1995,3,1,0,1,191950000
+Surulere,Terrace,4,5,188,1980,3,0,0,0,46210000
+Ajah,Terrace,4,3,328,2001,2,0,0,0,75100000
+Lekki,Penthouse,7,7,463,2001,4,1,0,0,406190000
+Ikeja,Flat,1,1,114,2013,0,1,0,0,46740000
+Ajah,Semi-Detached Duplex,3,3,236,2006,2,1,0,1,80520000
+Gbagada,Semi-Detached Duplex,4,4,384,2018,2,0,0,1,163190000
+Victoria Island,Terrace,3,2,227,1991,1,0,0,1,184930000
+Lekki,Detached Duplex,4,3,326,1980,1,0,0,1,132810000
+Lekki,Flat,1,1,75,1996,1,0,0,1,28940000
+Gbagada,Detached Duplex,8,9,707,1983,3,0,0,1,323610000
+Lekki Phase 1,Bungalow,4,4,309,2017,1,0,0,1,219670000
+Gbagada,Semi-Detached Duplex,3,2,302,2003,1,0,0,1,98680000
+Lekki,Terrace,4,4,273,2006,2,0,0,0,117740000
+Gbagada,Terrace,3,3,215,2006,1,0,0,1,70320000
+Ojodu,Terrace,3,2,282,2018,1,0,0,0,77230000
+Ajah,Detached Duplex,5,4,358,1995,2,0,1,0,111900000
+Victoria Island,Penthouse,5,4,390,1994,3,0,0,1,509930000
+Ikeja,Semi-Detached Duplex,7,7,363,2008,3,0,0,1,199260000
+Lekki Phase 1,Penthouse,7,7,466,2003,2,1,0,1,655900000
+Ojodu,Terrace,4,4,190,2025,1,0,0,1,51170000
+Surulere,Terrace,4,3,193,1995,2,1,0,1,56180000
+Lekki Phase 1,Semi-Detached Duplex,3,4,209,2005,1,0,0,1,140900000
+Ikeja GRA,Flat,2,2,112,2024,2,0,0,0,61590000
+Victoria Island,Penthouse,5,6,316,2007,2,0,0,1,399610000
+Lekki Phase 1,Flat,3,2,208,2019,0,0,0,0,116000000
+Gbagada,Terrace,6,7,313,2017,3,0,0,0,126170000
+Ikeja GRA,Detached Duplex,8,9,696,1982,4,0,0,0,505980000
+Gbagada,Semi-Detached Duplex,4,4,273,1991,2,1,0,1,118560000
+Ojodu,Detached Duplex,8,8,582,1980,3,1,1,0,179180000
+Ikorodu,Semi-Detached Duplex,5,6,331,2015,2,0,0,0,51820000
+Yaba,Flat,1,2,161,1981,0,0,0,0,33690000
+Ikeja,Flat,2,3,152,1984,0,0,0,1,41080000
+Surulere,Terrace,3,4,199,1993,1,0,0,0,56890000
+Magodo,Penthouse,7,7,488,2015,3,0,0,1,374890000
+Magodo,Flat,1,1,101,1991,0,0,0,1,33900000
+Ikeja,Detached Duplex,8,8,629,2007,4,0,0,0,374520000
+Lekki Phase 1,Semi-Detached Duplex,4,3,216,2007,3,1,0,1,179550000
+Ikoyi,Flat,1,1,148,2025,2,0,0,1,187240000
+Victoria Island,Semi-Detached Duplex,6,5,397,2007,4,1,0,0,428920000
+Lekki Phase 1,Detached Duplex,8,7,696,2010,4,1,1,0,924280000
+Banana Island,Terrace,4,4,252,2025,3,0,0,1,471920000
+Ojodu,Bungalow,3,2,159,1998,1,1,0,1,36420000
+Victoria Island,Detached Duplex,8,9,725,1980,4,1,0,1,799970000
+Yaba,Terrace,2,2,195,1985,0,0,0,0,47340000
+Ojodu,Detached Duplex,8,8,630,1985,5,0,0,0,191890000
+Banana Island,Detached Duplex,5,4,403,1995,1,1,0,1,710280000
+Festac,Flat,1,1,67,2025,1,1,0,1,17650000
+Magodo,Semi-Detached Duplex,5,5,377,1997,2,1,0,1,197490000
+Lekki,Bungalow,4,5,201,2020,3,0,0,1,105900000
+Lekki,Flat,2,2,127,2011,1,1,0,1,66520000
+Ajah,Detached Duplex,4,5,324,2005,3,0,0,0,112010000
+Yaba,Detached Duplex,8,9,749,2017,6,0,0,1,501580000
+Ojodu,Terrace,3,3,264,1980,1,0,0,1,49390000
+Ikorodu,Semi-Detached Duplex,5,4,319,2009,2,1,0,0,51660000
+Magodo,Flat,2,1,129,1997,0,0,0,1,40610000
+Ajah,Detached Duplex,8,9,527,2005,5,0,0,1,238150000
+Lekki Phase 1,Detached Duplex,5,6,455,2020,4,0,0,1,515460000
+Ikoyi,Flat,2,3,159,2016,1,0,0,1,186090000
+Ikorodu,Flat,1,2,91,2000,0,1,0,1,11840000
+Banana Island,Terrace,4,5,188,1993,4,1,0,0,273370000
+Ojodu,Semi-Detached Duplex,4,4,306,2023,2,0,0,1,87200000
+Magodo,Bungalow,3,4,175,2007,1,0,0,0,67590000
+Gbagada,Terrace,6,5,331,1996,3,0,0,1,110580000
+Ikoyi,Flat,2,2,111,2021,0,0,0,1,130210000
+Festac,Detached Duplex,7,8,464,2004,2,0,1,1,177340000
+Gbagada,Penthouse,7,8,472,1985,3,1,0,1,222490000
+Surulere,Detached Duplex,8,7,742,1981,4,0,0,0,253870000
+Victoria Island,Terrace,3,2,256,1983,1,1,0,1,186770000
+Victoria Island,Semi-Detached Duplex,3,3,268,2018,2,0,0,1,319780000
+Ikorodu,Terrace,6,6,336,1996,4,0,0,1,53860000
+Victoria Island,Terrace,4,5,281,2022,2,0,0,0,286760000
+Ikorodu,Flat,3,3,200,1994,2,1,0,1,26010000
+Victoria Island,Flat,4,3,212,1985,2,0,0,1,151670000
+Ikeja,Terrace,4,4,304,2017,2,1,0,0,137460000
+Ikorodu,Flat,2,3,194,1983,1,1,0,0,21900000
+Festac,Terrace,3,3,221,2023,1,1,0,1,68130000
+Ikeja,Flat,1,1,101,1986,0,0,0,1,24850000
+Lekki Phase 1,Penthouse,7,7,426,1991,4,0,0,1,369100000
+Surulere,Semi-Detached Duplex,3,3,246,1993,1,0,0,0,78280000
+Surulere,Bungalow,3,2,249,1984,1,1,0,0,58160000
+Yaba,Flat,2,3,155,2022,1,0,0,1,61020000
+Festac,Flat,3,3,117,2022,2,0,0,1,32210000
+Surulere,Detached Duplex,6,6,453,1995,4,1,0,0,173210000
+Ikeja,Semi-Detached Duplex,5,6,360,1985,2,0,0,1,131870000
+Magodo,Flat,2,3,94,2022,2,1,0,1,45300000
+Surulere,Terrace,3,3,254,1992,1,0,0,0,60970000
+Banana Island,Flat,3,4,186,2018,1,1,0,0,314970000
+Ikoyi,Flat,2,3,203,1995,1,0,1,1,177280000
+Magodo,Terrace,2,1,256,1996,2,0,0,0,91220000
+Ojodu,Flat,3,4,171,2003,3,0,0,1,47550000
+Magodo,Terrace,2,2,183,1985,2,0,0,1,50970000
+Lekki Phase 1,Flat,2,1,122,1995,2,0,0,1,65370000
+Ikeja GRA,Terrace,3,4,279,2001,1,0,0,1,158560000
+Magodo,Bungalow,5,5,307,1990,3,0,0,1,102120000
+Lekki Phase 1,Bungalow,2,3,202,1982,1,0,1,0,90950000
+Ikeja GRA,Penthouse,6,6,388,1983,2,1,0,0,279780000
+Yaba,Terrace,1,1,201,2006,1,0,0,1,77380000
+Banana Island,Semi-Detached Duplex,6,6,296,2021,1,0,0,0,608350000
+Ikeja,Terrace,3,4,269,1984,1,0,0,0,80170000
+Ojodu,Flat,2,2,111,2015,0,0,0,1,29700000
+Ajah,Detached Duplex,8,7,621,2005,2,1,1,1,336790000
+Lekki,Penthouse,7,7,468,2018,3,0,0,1,453340000
+Yaba,Semi-Detached Duplex,6,5,408,2002,3,0,0,0,162940000
+Ajah,Flat,1,2,70,1994,0,0,0,1,14470000
+Ikeja,Detached Duplex,8,7,652,1987,3,0,0,0,268170000
+Banana Island,Flat,1,1,132,1996,0,0,0,1,152730000
+Gbagada,Terrace,4,4,255,2005,2,0,0,0,97720000
+Ojodu,Bungalow,1,2,126,2002,1,0,0,1,25070000
+Ikeja,Flat,1,1,99,1994,0,1,0,1,32510000
+Lekki,Semi-Detached Duplex,5,6,341,2003,3,0,0,0,193730000
+Ajah,Terrace,2,3,197,2014,1,0,0,1,50330000
+Ikoyi,Bungalow,2,3,135,2019,1,1,0,0,144450000
+Surulere,Terrace,4,4,216,1983,2,0,0,1,58260000
+Festac,Semi-Detached Duplex,5,5,300,2021,2,0,0,0,95580000
+Magodo,Bungalow,2,3,194,2007,0,0,0,1,56610000
+Festac,Semi-Detached Duplex,4,5,277,1991,2,0,1,0,69710000
+Lekki Phase 1,Detached Duplex,3,4,304,2016,1,0,0,1,324640000
+Victoria Island,Flat,3,2,173,1993,1,1,0,0,127200000
+Ikorodu,Semi-Detached Duplex,4,5,252,1980,2,0,0,0,33570000
+Ikeja,Bungalow,3,4,226,1988,1,0,0,1,70620000
+Ikeja,Terrace,5,6,339,2016,3,0,0,1,141320000
+Victoria Island,Semi-Detached Duplex,6,7,345,2000,3,0,0,1,435290000
+Gbagada,Detached Duplex,5,4,348,2006,1,0,1,0,134770000
+Banana Island,Terrace,2,2,202,2014,0,0,0,1,284250000
+Yaba,Flat,2,1,141,2000,2,0,0,1,48430000
+Lekki Phase 1,Flat,3,2,186,1991,2,0,0,1,98160000
+Ikorodu,Detached Duplex,7,7,498,2021,3,0,1,1,127290000
+Banana Island,Flat,1,1,146,2009,1,0,0,1,183550000
+Victoria Island,Detached Duplex,5,4,308,2016,3,0,0,1,402180000
+Lekki,Flat,1,2,83,2010,2,1,0,1,40050000
+Yaba,Penthouse,5,5,392,1996,4,0,0,1,189330000
+Banana Island,Flat,1,2,125,2021,2,0,0,0,164580000
+Magodo,Terrace,4,4,312,1983,1,1,0,1,123900000
+Festac,Flat,1,2,149,1987,0,1,0,1,25590000
+Victoria Island,Flat,3,3,118,1989,0,1,0,1,95680000
+Ikeja,Bungalow,3,2,303,2020,1,0,0,1,114010000
+Ikeja GRA,Penthouse,3,2,225,1992,1,1,0,1,157100000
+Yaba,Flat,1,1,66,1986,1,1,0,0,16730000
+Ikeja,Bungalow,3,4,244,1986,1,0,0,1,76390000
+Ikorodu,Penthouse,5,4,393,1984,2,1,0,1,63220000
+Banana Island,Penthouse,5,4,358,2023,3,0,0,1,976200000
+Lekki,Bungalow,5,5,284,2013,3,0,1,1,160920000
+Banana Island,Terrace,4,5,275,2006,3,0,0,1,454380000
+Lekki Phase 1,Detached Duplex,8,7,732,2007,5,0,0,1,616660000
+Surulere,Semi-Detached Duplex,4,4,218,2006,2,0,0,0,81450000
+Banana Island,Detached Duplex,8,8,739,2011,4,0,0,0,1537100000
+Ikoyi,Semi-Detached Duplex,3,3,267,2006,1,1,0,0,351670000
+Ikorodu,Flat,1,2,80,1985,1,0,0,1,8350000
+Surulere,Semi-Detached Duplex,4,5,201,2003,1,1,0,1,83430000
+Ojodu,Flat,2,1,190,1987,2,1,0,1,39240000
+Ikorodu,Flat,4,5,197,2018,1,0,0,1,27650000
+Ikeja,Detached Duplex,8,9,608,1991,3,0,0,1,320620000
+Ikorodu,Detached Duplex,6,7,339,1990,2,0,0,1,53790000
+Magodo,Detached Duplex,5,4,371,1996,3,0,0,1,183000000
+Ikorodu,Bungalow,5,6,350,1983,3,1,0,1,45370000
+Ikeja GRA,Flat,2,3,105,2007,2,1,0,0,54100000
+Magodo,Semi-Detached Duplex,5,5,326,1990,1,0,0,1,126900000
+Gbagada,Terrace,3,2,260,1990,2,0,0,0,79930000
+Banana Island,Penthouse,6,6,400,1988,2,0,0,1,792020000
+Magodo,Terrace,3,4,200,2003,1,0,0,1,85720000
+Ikeja,Bungalow,6,6,307,1982,3,0,0,0,87590000
+Victoria Island,Terrace,3,2,190,2025,2,0,0,1,203910000
+Yaba,Semi-Detached Duplex,5,5,411,1986,3,0,0,1,171300000
+Ojodu,Semi-Detached Duplex,4,5,291,1994,2,1,0,1,89030000
+Festac,Flat,3,4,211,1986,0,0,0,0,41300000
+Lekki Phase 1,Penthouse,5,6,346,1997,2,0,0,1,356630000
+Ajah,Flat,1,1,71,1981,0,1,0,0,14970000
+Ikoyi,Flat,2,2,182,1996,1,0,0,0,135120000
+Gbagada,Flat,3,4,176,2019,2,0,0,1,75800000
+Ikeja,Terrace,4,5,299,1994,3,0,0,1,121640000
+Gbagada,Terrace,6,5,332,2013,4,0,0,1,126410000
+Lekki Phase 1,Terrace,4,5,284,1980,3,0,0,1,171990000
+Surulere,Flat,3,4,170,2009,1,0,0,1,49320000
+Ajah,Flat,2,1,147,2020,0,0,1,1,41410000
+Surulere,Bungalow,3,4,179,1980,2,0,0,0,33240000
+Magodo,Semi-Detached Duplex,4,3,246,2018,3,0,0,1,143420000
+Ajah,Terrace,4,5,316,1994,2,1,0,0,86660000
+Gbagada,Bungalow,3,3,175,2016,1,1,0,1,65620000
+Yaba,Semi-Detached Duplex,5,6,282,2021,3,0,0,1,147260000
+Ojodu,Semi-Detached Duplex,3,2,245,2009,2,0,0,1,68630000
+Gbagada,Semi-Detached Duplex,3,3,223,2007,1,0,0,1,89980000
+Banana Island,Detached Duplex,8,7,484,2012,4,0,0,0,973810000
+Ikorodu,Semi-Detached Duplex,2,3,237,2003,0,0,0,0,31780000
+Festac,Detached Duplex,8,8,602,2009,4,1,0,0,223780000
+Banana Island,Flat,1,1,104,2004,0,1,0,0,140400000
+Gbagada,Penthouse,5,4,369,1981,2,0,0,0,133950000
+Ajah,Penthouse,3,4,235,2011,1,0,0,1,93540000
+Lekki,Detached Duplex,4,5,331,2023,3,1,0,1,270830000
+Lekki,Bungalow,5,6,303,1981,3,0,0,0,106390000
+Ikorodu,Terrace,4,5,250,1996,1,0,0,1,34180000
+Ajah,Detached Duplex,7,6,491,2017,3,1,0,1,238810000
+Festac,Bungalow,6,5,383,2016,2,1,0,1,109260000
+Ikorodu,Semi-Detached Duplex,4,4,235,1982,2,1,0,1,35130000
+Magodo,Detached Duplex,6,6,411,1991,3,0,1,1,235700000
+Lekki,Terrace,3,4,262,1990,2,1,0,1,128580000
+Banana Island,Terrace,1,1,177,2017,0,0,0,0,246390000
+Ikorodu,Penthouse,8,7,416,2017,5,1,1,1,135210000
+Victoria Island,Terrace,6,6,344,2003,2,0,0,0,279330000
+Ajah,Detached Duplex,8,8,613,2016,5,0,1,0,349130000
+Banana Island,Flat,4,4,198,1999,1,0,0,0,255060000
+Ajah,Penthouse,6,6,436,2000,3,1,1,0,209270000
+Ojodu,Semi-Detached Duplex,4,3,279,1980,4,0,0,1,58850000
+Ojodu,Semi-Detached Duplex,4,4,209,1996,3,0,0,0,48930000
+Ikeja GRA,Terrace,3,2,257,1993,1,0,0,1,122970000
+Ikorodu,Flat,3,2,176,2019,2,0,0,0,22410000
+Victoria Island,Detached Duplex,8,7,719,1989,4,1,1,1,992590000
+Lekki Phase 1,Bungalow,4,4,262,1997,2,1,0,1,170300000
+Ikoyi,Semi-Detached Duplex,3,3,203,2025,2,1,0,1,289690000
+Victoria Island,Terrace,4,3,278,2007,3,1,0,1,318680000
+Ojodu,Semi-Detached Duplex,5,4,324,1992,3,0,0,1,88350000
+Ikeja GRA,Detached Duplex,8,8,560,1983,4,0,1,1,464040000
+Victoria Island,Detached Duplex,8,9,595,2011,4,0,0,0,764300000
+Surulere,Detached Duplex,6,5,400,1984,3,1,1,1,161200000
+Festac,Semi-Detached Duplex,5,5,232,1987,3,1,0,1,72010000
+Ajah,Terrace,3,3,175,2007,0,0,0,0,39290000
+Ikoyi,Flat,1,1,64,1982,0,1,0,1,41630000
+Lekki,Semi-Detached Duplex,5,6,403,2011,2,0,0,1,247170000
+Ajah,Semi-Detached Duplex,6,7,367,2004,4,0,0,1,125330000
+Yaba,Detached Duplex,8,7,546,2012,3,0,0,0,289170000
+Yaba,Detached Duplex,8,9,669,1990,4,1,0,1,426810000
+Ikoyi,Flat,2,1,166,2014,2,0,0,1,151830000
+Ikeja GRA,Penthouse,6,5,397,2011,2,0,0,0,326130000
+Lekki,Flat,3,3,213,2002,3,0,0,1,86410000
+Yaba,Bungalow,6,6,359,2014,4,0,0,0,145760000
+Lekki,Flat,2,2,104,2024,1,0,1,0,52030000
+Lekki Phase 1,Bungalow,4,4,350,2006,1,0,0,0,193960000
+Lekki Phase 1,Bungalow,3,4,227,2014,0,0,0,0,151310000
+Gbagada,Flat,2,2,212,2005,1,0,0,1,67050000
+Lekki,Flat,2,3,171,1998,1,0,0,1,75110000
+Banana Island,Semi-Detached Duplex,4,3,375,1997,2,1,0,1,618500000
+Lekki,Penthouse,3,4,261,2005,2,0,0,1,189330000
+Lekki Phase 1,Flat,2,2,124,2009,1,0,1,0,82200000
+Festac,Bungalow,5,4,313,1986,3,0,1,1,67980000
+Yaba,Flat,2,2,155,1981,2,0,0,1,41650000
+Ikeja,Flat,2,1,108,2020,1,0,0,1,43370000
+Banana Island,Flat,3,4,125,2000,0,0,0,0,147530000
+Surulere,Flat,2,2,145,1989,0,0,0,1,31570000
+Ikorodu,Terrace,4,5,243,2024,2,0,0,1,41210000
+Ikeja,Bungalow,5,6,388,2019,2,0,0,1,173230000
+Ikoyi,Detached Duplex,8,9,649,1982,5,0,1,1,954340000
+Ikeja,Penthouse,3,2,331,1989,2,1,0,1,164070000
+Yaba,Detached Duplex,8,7,541,1987,4,1,0,1,318630000
+Festac,Bungalow,3,3,135,2015,2,0,0,0,28900000
+Victoria Island,Semi-Detached Duplex,4,4,340,2007,1,1,0,1,395700000
+Banana Island,Flat,1,2,82,1981,1,0,0,0,75130000
+Ikeja GRA,Bungalow,3,3,188,1981,2,0,0,1,79190000
+Gbagada,Terrace,4,3,286,1982,3,0,0,1,82160000
+Lekki,Bungalow,4,4,204,2021,2,0,0,0,89190000
+Ikorodu,Flat,2,1,113,2001,1,0,0,0,12900000
+Ajah,Terrace,1,1,158,1986,0,0,0,1,31770000
+Victoria Island,Penthouse,3,3,305,1997,1,0,0,0,323790000
+Magodo,Penthouse,4,5,190,2019,2,0,0,1,120810000
+Lekki,Semi-Detached Duplex,4,4,348,2009,2,0,0,0,185650000
+Lekki Phase 1,Bungalow,4,5,312,1995,3,0,0,1,181010000
+Ikoyi,Flat,2,1,191,2014,1,0,0,1,213550000
+Ikeja GRA,Semi-Detached Duplex,4,3,301,2005,3,1,0,1,201900000
+Magodo,Detached Duplex,6,7,374,1994,3,0,0,1,183150000
+Festac,Terrace,5,4,319,2006,1,0,0,0,65380000
+Ojodu,Bungalow,5,5,388,1996,3,0,0,0,89240000
+Gbagada,Semi-Detached Duplex,2,1,205,2002,1,1,0,1,83520000
+Yaba,Detached Duplex,5,4,303,2001,1,0,1,1,123840000
+Lekki Phase 1,Semi-Detached Duplex,7,6,413,2022,5,1,0,1,510320000
+Ikorodu,Detached Duplex,8,9,551,1989,3,1,1,1,122050000
+Ajah,Detached Duplex,4,4,291,2021,1,0,0,0,108510000
+Ikeja GRA,Flat,1,1,124,1990,0,0,0,0,50200000
+Surulere,Terrace,3,3,208,1991,0,1,0,1,57280000
+Surulere,Flat,4,4,213,1994,2,0,0,1,50980000
+Ajah,Detached Duplex,8,9,724,1986,3,1,0,0,328420000
+Ikoyi,Flat,2,3,216,1983,0,1,0,0,168900000
+Ajah,Detached Duplex,6,6,463,2016,3,0,1,1,241480000
+Lekki Phase 1,Detached Duplex,8,9,731,2021,4,0,0,1,943710000
+Ikeja,Semi-Detached Duplex,6,5,382,1995,3,0,0,1,155880000
+Lekki Phase 1,Terrace,6,7,235,2000,2,0,0,0,166270000
+Victoria Island,Bungalow,7,6,374,1982,3,0,0,0,264810000
+Yaba,Flat,2,3,110,2005,0,0,0,1,38880000
+Ojodu,Bungalow,4,3,276,1983,2,0,0,1,49700000
+Ikeja,Flat,3,3,209,2003,1,0,0,1,74650000
+Victoria Island,Terrace,4,4,318,1995,2,1,0,1,335960000
+Surulere,Penthouse,6,5,463,2023,3,0,1,1,302410000
+Surulere,Terrace,3,4,256,1982,1,0,0,1,62460000
+Ikoyi,Detached Duplex,8,8,669,2016,3,1,1,1,1539660000
+Magodo,Flat,2,1,160,1998,2,0,1,0,57250000
+Yaba,Detached Duplex,8,8,602,2015,4,0,1,1,393100000
+Ojodu,Semi-Detached Duplex,5,4,312,1992,2,0,0,0,77070000
+Ojodu,Detached Duplex,8,7,735,2019,5,1,0,1,345010000
+Lekki Phase 1,Terrace,4,3,248,2002,2,0,0,1,163640000
+Ajah,Bungalow,5,5,274,1987,2,0,0,0,53100000
+Surulere,Detached Duplex,8,8,591,2001,4,0,0,1,234890000
+Ikorodu,Terrace,5,5,221,2008,2,0,0,0,31080000
+Ojodu,Penthouse,3,3,197,2006,2,0,0,1,67730000
+Lekki Phase 1,Bungalow,5,6,258,2015,4,0,0,1,193230000
+Magodo,Semi-Detached Duplex,3,2,239,2023,1,1,0,1,143440000
+Yaba,Flat,2,2,115,1995,2,0,0,1,33530000
+Lekki Phase 1,Flat,3,3,153,2020,1,1,0,0,143260000
+Ojodu,Semi-Detached Duplex,5,4,322,2006,1,1,0,1,99820000
+Yaba,Semi-Detached Duplex,6,7,366,2013,5,0,0,0,170110000
+Ojodu,Detached Duplex,7,6,520,2015,3,0,0,1,182290000
+Ikorodu,Flat,1,2,72,2024,0,0,0,0,8800000
+Ikorodu,Semi-Detached Duplex,5,5,325,2001,1,0,0,1,54300000
+Yaba,Flat,3,3,209,1996,2,1,0,0,71320000
+Festac,Flat,2,2,151,1981,0,1,0,0,24570000
+Victoria Island,Semi-Detached Duplex,4,4,401,2019,1,0,0,0,490970000
+Lekki,Semi-Detached Duplex,5,5,331,1993,2,0,0,0,132280000
+Yaba,Semi-Detached Duplex,3,2,222,1980,1,0,0,0,60250000
+Lekki Phase 1,Flat,2,1,160,2025,2,0,0,0,96380000
+Magodo,Detached Duplex,6,7,476,1982,3,1,0,1,243070000
+Lekki Phase 1,Flat,2,3,95,2025,2,1,0,0,75410000
+Festac,Detached Duplex,4,3,325,2009,4,0,1,1,121080000
+Magodo,Semi-Detached Duplex,4,4,242,2025,1,0,0,1,165860000
+Ajah,Terrace,4,5,338,2009,4,1,0,1,135800000
+Banana Island,Detached Duplex,6,6,358,1997,2,0,0,1,595850000
+Ojodu,Penthouse,5,6,391,2024,4,1,0,1,226850000
+Surulere,Detached Duplex,5,4,348,2025,2,0,0,1,154070000
+Victoria Island,Terrace,4,3,319,1987,1,0,1,0,236070000
+Gbagada,Detached Duplex,5,5,404,2004,1,0,0,0,162180000
+Victoria Island,Flat,2,2,214,2004,1,1,0,0,189710000
+Victoria Island,Semi-Detached Duplex,4,4,206,2021,2,1,0,0,296230000
+Lekki,Flat,1,1,131,2013,1,0,0,1,54580000
+Victoria Island,Flat,3,2,70,1989,1,1,0,0,49140000
+Ojodu,Detached Duplex,7,7,567,1998,3,0,1,1,222720000
+Gbagada,Bungalow,3,2,122,2018,1,0,0,0,44280000
+Ojodu,Flat,2,3,157,1993,1,0,0,1,37170000
+Gbagada,Flat,3,2,159,1993,2,0,0,0,44200000
+Ikeja,Detached Duplex,8,8,700,1986,4,0,0,1,300950000
+Gbagada,Detached Duplex,7,7,526,2013,3,1,0,1,306790000
+Lekki Phase 1,Semi-Detached Duplex,3,3,255,2011,2,0,0,0,177970000
+Ikeja GRA,Flat,1,2,78,2017,1,1,0,0,37750000
+Yaba,Semi-Detached Duplex,6,6,340,1997,2,0,0,1,152800000
+Festac,Flat,2,1,157,1987,2,0,1,0,27550000
+Lekki,Detached Duplex,5,5,385,2011,1,0,0,1,255930000
+Yaba,Flat,3,3,214,1989,1,0,0,0,57730000
+Ikoyi,Semi-Detached Duplex,4,4,298,1982,3,0,0,1,307280000
+Banana Island,Detached Duplex,8,7,614,1999,3,0,0,0,1316390000
+Ikoyi,Flat,1,1,89,1989,1,0,0,1,70660000
+Surulere,Detached Duplex,7,6,449,2001,5,0,0,1,201190000
+Victoria Island,Flat,1,1,140,2022,0,0,1,0,121890000
+Ikorodu,Detached Duplex,5,6,397,1996,3,0,1,1,87670000
+Ajah,Flat,3,3,163,1990,3,0,0,1,36160000
+Banana Island,Semi-Detached Duplex,3,3,202,1995,1,0,0,0,286950000
+Magodo,Flat,1,2,92,2003,3,0,0,0,34960000
+Festac,Flat,2,3,161,1990,2,1,0,1,28950000
+Lekki Phase 1,Bungalow,3,3,177,2007,2,1,0,0,109320000
+Lekki Phase 1,Semi-Detached Duplex,3,4,216,1998,2,0,0,1,155030000
+Ikeja,Detached Duplex,8,9,611,1990,5,0,0,1,349550000
+Gbagada,Semi-Detached Duplex,5,4,320,2006,2,0,0,1,111760000
+Ojodu,Flat,1,1,131,2001,0,1,0,1,30120000
+Victoria Island,Semi-Detached Duplex,3,3,239,2019,3,0,0,0,219000000
+Yaba,Detached Duplex,8,9,675,1985,4,1,0,1,385530000
+Surulere,Bungalow,6,7,347,2005,3,1,0,1,139120000
+Ajah,Terrace,3,2,211,1997,2,0,0,1,50010000
+Yaba,Flat,1,1,123,1992,0,0,0,1,34750000
+Banana Island,Penthouse,3,3,213,2016,2,0,1,1,563630000
+Ikoyi,Flat,1,2,80,1988,1,0,0,0,52620000
+Banana Island,Flat,4,4,219,2021,1,0,0,1,312030000
+Ajah,Terrace,4,4,244,1995,2,0,1,1,63460000
+Ikeja GRA,Terrace,4,4,317,1980,2,0,0,0,122890000
+Ojodu,Flat,2,3,151,1984,1,1,0,1,32160000
+Ajah,Terrace,4,5,310,2014,2,1,0,0,103210000
+Ojodu,Flat,3,2,213,2003,2,0,0,1,51240000
+Festac,Flat,1,1,83,2019,1,1,0,1,18150000
+Ikeja GRA,Detached Duplex,8,9,720,2017,5,1,0,0,742450000
+Gbagada,Terrace,4,4,209,2019,2,0,0,1,75210000
+Ikeja GRA,Flat,1,1,95,1982,1,1,1,0,50060000
+Victoria Island,Terrace,6,6,325,2002,2,0,0,0,297430000
+Ojodu,Flat,2,1,192,2020,1,0,1,1,55640000
+Banana Island,Detached Duplex,7,6,503,1982,5,0,0,1,898040000
+Ikeja GRA,Detached Duplex,6,5,348,1996,3,1,0,0,283980000
+Ajah,Bungalow,2,3,161,1994,1,1,0,0,32700000
+Ikeja,Flat,1,2,165,1994,1,1,1,1,65930000
+Gbagada,Terrace,4,3,198,2023,4,1,0,1,93000000
+Ajah,Detached Duplex,8,7,575,2015,4,0,0,0,270040000
+Gbagada,Semi-Detached Duplex,3,2,245,1996,1,0,1,1,80590000
+Lekki,Detached Duplex,5,5,280,1982,3,0,0,0,139600000
+Yaba,Detached Duplex,8,8,626,1982,5,0,0,1,286630000
+Ikorodu,Flat,3,4,191,2003,1,1,1,1,26630000
+Ajah,Terrace,5,6,307,1997,3,0,0,0,84490000
+Ikorodu,Detached Duplex,6,5,424,1991,3,0,0,0,64590000
+Ikeja GRA,Flat,2,1,108,2001,1,0,0,0,43380000
+Festac,Terrace,3,3,187,1987,3,1,0,0,34530000
+Surulere,Terrace,4,3,341,1988,2,0,0,1,97060000
+Ikoyi,Bungalow,3,4,217,1999,2,0,0,1,177840000
+Gbagada,Semi-Detached Duplex,4,4,320,2007,2,1,0,1,149830000
+Ikeja GRA,Semi-Detached Duplex,7,7,419,1983,4,0,0,1,293810000
+Festac,Semi-Detached Duplex,2,2,249,1990,1,1,0,1,58320000
+Surulere,Bungalow,4,4,275,2001,2,0,0,1,70850000
+Banana Island,Detached Duplex,8,9,738,2023,4,0,0,1,2402380000
+Lekki,Flat,1,2,138,2019,1,0,0,0,57320000
+Surulere,Detached Duplex,8,9,666,1988,5,1,1,0,346320000
+Ikoyi,Penthouse,4,4,255,2005,1,0,0,1,382080000
+Victoria Island,Semi-Detached Duplex,4,4,203,2008,2,0,0,1,211390000
+Festac,Flat,1,1,90,2019,1,0,0,1,23000000
+Ojodu,Terrace,5,5,330,2022,2,0,0,1,98290000
+Ojodu,Flat,2,2,141,1987,1,1,0,1,24950000
+Victoria Island,Flat,3,3,176,1988,1,1,0,1,125030000
+Gbagada,Terrace,4,5,272,2017,2,0,0,0,89520000
+Gbagada,Bungalow,6,5,377,1993,3,0,0,1,111070000
+Yaba,Flat,1,2,67,2004,0,0,0,1,21370000
+Ikeja,Semi-Detached Duplex,3,4,238,2008,0,0,1,0,106700000
+Ikeja,Terrace,3,4,189,2011,0,0,0,0,72410000
+Lekki Phase 1,Flat,2,3,137,1989,1,0,0,0,64150000
+Festac,Semi-Detached Duplex,4,3,228,1993,2,1,0,0,53190000
+Ojodu,Bungalow,6,5,363,2012,3,0,0,1,93520000
+Surulere,Detached Duplex,8,8,635,2022,4,0,0,0,355710000
+Victoria Island,Terrace,4,5,333,1982,2,0,0,0,180330000
+Yaba,Bungalow,3,3,241,2021,3,0,0,1,93550000
+Gbagada,Detached Duplex,6,5,353,2011,3,0,0,0,155000000
+Festac,Detached Duplex,7,6,394,1993,3,0,0,0,109010000
+Magodo,Penthouse,3,3,190,2022,1,1,0,0,148870000
+Ojodu,Bungalow,2,2,173,1992,2,0,0,0,35000000
+Ikeja GRA,Semi-Detached Duplex,4,4,293,2017,2,0,0,1,209400000
+Lekki Phase 1,Terrace,3,4,251,1987,1,0,0,1,130710000
+Ikeja GRA,Flat,4,5,189,1999,1,0,0,1,98940000
+Lekki Phase 1,Detached Duplex,8,9,637,2010,2,0,0,0,577090000
+Victoria Island,Flat,3,3,200,2006,1,1,0,0,169960000
+Ikorodu,Terrace,4,4,331,2025,1,1,0,0,67400000
+Ikeja,Flat,1,1,107,2009,1,1,0,0,40490000
+Ikorodu,Detached Duplex,8,7,671,2007,4,1,0,0,147730000
+Ojodu,Flat,2,1,175,2017,1,1,0,0,46390000
+Yaba,Terrace,1,1,176,2005,0,1,0,1,62240000
+Ojodu,Flat,1,2,76,2016,0,0,0,1,20290000
+Ikoyi,Flat,1,2,128,2001,0,0,0,1,118240000
+Festac,Bungalow,3,4,254,2020,2,1,0,0,63950000
+Ikeja,Semi-Detached Duplex,5,5,393,1980,2,1,0,1,156070000
+Surulere,Penthouse,5,5,356,2011,3,0,0,1,191060000
+Yaba,Semi-Detached Duplex,5,4,368,1997,3,1,1,1,165660000
+Magodo,Penthouse,7,6,410,2015,4,0,1,0,367970000
+Magodo,Terrace,3,2,222,1981,2,0,0,1,67100000
+Yaba,Detached Duplex,8,7,522,2018,4,1,0,1,395700000
+Magodo,Detached Duplex,8,7,499,2013,4,0,1,0,312470000
+Ikeja,Bungalow,4,4,298,1991,3,0,0,1,86690000
+Banana Island,Semi-Detached Duplex,2,2,232,2015,0,0,0,1,314550000
+Ikorodu,Flat,2,2,99,2019,0,1,1,1,17020000
+Lekki,Semi-Detached Duplex,6,7,413,1997,4,1,0,0,233160000
+Magodo,Flat,3,3,155,2005,2,1,0,1,66500000
+Gbagada,Semi-Detached Duplex,5,5,266,2010,3,0,0,1,134060000
+Victoria Island,Penthouse,4,4,213,1999,2,0,0,1,289490000
+Ikorodu,Detached Duplex,5,5,299,1988,2,1,0,0,45780000
+Yaba,Detached Duplex,8,7,644,1991,4,1,0,0,314940000
+Surulere,Semi-Detached Duplex,5,6,299,1986,2,0,0,0,93850000
+Gbagada,Detached Duplex,8,8,511,2015,4,1,0,1,354380000
+Victoria Island,Detached Duplex,8,7,737,2021,4,1,0,1,1147700000
+Banana Island,Semi-Detached Duplex,4,5,273,1984,3,0,0,1,479490000
+Banana Island,Flat,3,3,106,2014,3,0,0,1,165780000
+Ikorodu,Flat,1,1,76,1994,1,0,0,1,7770000
+Gbagada,Bungalow,6,5,380,1998,3,0,0,0,125430000
+Magodo,Semi-Detached Duplex,5,4,376,2004,2,0,0,1,174650000
+Ajah,Bungalow,4,4,370,1986,2,0,0,1,90260000
+Lekki Phase 1,Terrace,4,3,333,2022,1,0,0,0,263020000
+Gbagada,Terrace,3,4,192,2025,2,0,0,0,73580000
+Ojodu,Semi-Detached Duplex,5,5,308,1990,2,0,0,1,79990000
+Ikeja,Penthouse,6,6,372,1980,3,0,0,0,169020000
+Magodo,Terrace,3,4,193,2006,1,1,0,1,84650000
+Ikorodu,Flat,3,2,219,1998,3,0,0,1,23300000
+Ikorodu,Bungalow,3,2,217,2004,2,0,1,0,24440000
+Surulere,Flat,2,3,189,2015,1,0,0,0,59290000
+Ajah,Penthouse,5,6,362,1998,3,0,0,0,133420000
+Festac,Flat,3,4,174,2024,2,0,0,1,51600000
+Festac,Semi-Detached Duplex,6,6,389,2003,2,0,0,0,114390000
+Ikoyi,Flat,2,3,157,2015,2,0,0,1,196160000
+Ikorodu,Bungalow,3,4,237,2014,2,1,0,1,35130000
+Lekki Phase 1,Flat,1,1,104,1982,1,0,0,1,53770000
+Ajah,Flat,2,2,199,2023,2,1,0,1,65560000
+Banana Island,Detached Duplex,6,6,370,1985,4,0,0,0,557030000
+Lekki,Semi-Detached Duplex,3,4,252,1997,2,0,0,0,114230000
+Ikorodu,Bungalow,2,2,146,2021,0,1,0,1,23360000
+Gbagada,Terrace,3,4,227,1984,2,0,0,1,59110000
+Ikoyi,Detached Duplex,8,8,703,1994,6,0,0,1,1128420000
+Yaba,Flat,2,1,186,1993,2,0,0,0,58100000
+Ikeja,Terrace,4,5,184,1984,1,1,0,0,54140000
+Lekki,Flat,1,1,77,1986,1,1,0,1,27440000
+Festac,Bungalow,2,3,171,2015,0,1,0,0,44010000
+Banana Island,Flat,1,1,201,2016,1,0,0,0,238250000
+Ajah,Terrace,5,5,290,2018,3,1,0,0,109690000
+Magodo,Terrace,5,5,338,1990,4,0,0,0,113970000
+Lekki,Semi-Detached Duplex,3,3,203,2002,3,0,0,0,102220000
+Banana Island,Flat,1,2,86,2009,0,1,0,0,131460000
+Ajah,Flat,1,1,74,2023,1,0,0,0,17210000
+Ajah,Semi-Detached Duplex,4,3,221,1993,1,0,0,1,47570000
+Magodo,Bungalow,5,4,327,2021,3,0,0,0,143080000
+Ikeja GRA,Detached Duplex,8,9,666,1990,5,1,0,1,640670000
+Lekki,Flat,2,1,135,2015,2,0,0,1,62780000
+Lekki Phase 1,Semi-Detached Duplex,4,4,263,1986,1,0,1,1,179590000
+Surulere,Penthouse,3,2,245,2021,1,1,0,1,143830000
+Ajah,Semi-Detached Duplex,4,5,310,2019,3,0,0,1,129210000
+Lekki,Terrace,3,4,182,2025,1,0,0,0,97690000
+Ikeja,Semi-Detached Duplex,6,7,417,2019,3,0,0,0,225550000
+Banana Island,Terrace,3,2,267,2000,2,1,0,1,429960000
+Banana Island,Flat,1,2,116,2003,3,1,0,0,155560000
+Ikeja GRA,Penthouse,6,7,374,2009,3,1,1,1,550170000
+Ikeja GRA,Semi-Detached Duplex,4,3,247,1988,3,1,0,1,171440000
+Banana Island,Terrace,5,4,343,2007,2,1,0,1,614450000
+Ikeja GRA,Penthouse,5,6,244,2017,3,0,0,0,249900000
+Ikeja,Bungalow,5,4,296,1990,3,1,0,1,99530000
+Banana Island,Bungalow,2,1,204,1993,1,1,0,1,229400000
+Surulere,Flat,2,1,172,2000,0,0,0,1,38800000
+Lekki,Detached Duplex,8,8,674,1986,6,0,0,1,438990000
+Ojodu,Terrace,3,3,285,1994,0,1,0,0,63790000
+Ikeja,Penthouse,6,6,419,2003,2,0,0,1,245670000
+Ikorodu,Flat,1,1,170,2022,0,0,0,1,24870000
+Banana Island,Bungalow,4,4,264,1995,1,0,0,1,315910000
+Magodo,Flat,1,1,104,1999,0,0,0,0,33910000
+Surulere,Terrace,2,3,167,1990,1,0,1,1,46070000
+Ikorodu,Flat,4,4,199,2020,1,0,0,1,26890000
+Ikeja GRA,Flat,2,2,73,1981,2,0,0,0,24880000
+Ikeja,Flat,2,2,171,2015,2,0,0,0,63680000
+Ikeja,Flat,1,1,64,2011,0,1,0,1,23830000
+Surulere,Semi-Detached Duplex,3,3,303,2016,1,0,1,0,121900000
+Ikorodu,Flat,4,3,219,1985,2,0,0,1,24340000
+Magodo,Terrace,1,1,160,2009,0,0,0,0,59560000
+Ikoyi,Semi-Detached Duplex,5,4,327,1982,1,1,0,1,329420000
+Gbagada,Bungalow,5,6,355,1995,4,0,0,1,128410000
+Ikeja GRA,Flat,2,1,164,2019,1,1,0,1,118130000
+Lekki,Detached Duplex,7,8,558,2018,5,1,1,1,516460000
+Magodo,Detached Duplex,8,7,487,2018,2,1,0,0,341230000
+Yaba,Flat,3,3,166,1992,2,1,0,0,47950000
+Ikeja,Detached Duplex,4,5,382,1989,2,1,0,0,171210000
+Ikorodu,Terrace,4,3,245,2015,3,1,0,0,37040000
+Victoria Island,Flat,3,4,162,1984,1,1,0,1,128110000
+Victoria Island,Flat,1,2,113,2020,2,0,0,1,110380000
+Lekki,Bungalow,2,3,204,2025,1,0,0,1,89400000
+Surulere,Semi-Detached Duplex,4,3,312,1997,1,0,0,1,95040000
+Yaba,Semi-Detached Duplex,5,5,329,2006,4,1,0,1,178810000
+Ojodu,Semi-Detached Duplex,3,3,246,2020,1,1,0,0,76630000
+Ajah,Terrace,4,5,227,2010,1,0,0,0,64220000
+Victoria Island,Detached Duplex,3,3,282,1997,2,0,0,1,279390000
+Lekki,Bungalow,6,6,389,2018,2,1,0,0,207250000
+Ikoyi,Flat,2,3,102,2004,2,0,0,0,97070000
+Festac,Detached Duplex,5,4,376,1985,3,0,1,1,110590000
+Victoria Island,Flat,1,1,75,2013,1,1,0,1,81290000
+Festac,Flat,1,1,147,1994,0,1,0,0,25790000
+Victoria Island,Bungalow,2,1,225,2006,0,0,0,0,143630000
+Victoria Island,Terrace,5,6,348,1999,3,1,0,1,377150000
+Ikoyi,Flat,3,4,159,1999,2,0,0,1,166980000
+Yaba,Terrace,4,5,244,1986,2,1,0,0,83990000
+Gbagada,Terrace,4,3,251,2020,1,1,1,1,129870000
+Gbagada,Penthouse,3,4,194,2006,1,0,1,0,93090000
+Victoria Island,Flat,2,3,174,2024,2,0,0,1,191470000
+Gbagada,Flat,2,3,106,1998,1,0,0,0,34500000
+Victoria Island,Flat,4,4,194,2019,3,0,0,0,192910000
+Ikeja GRA,Flat,1,1,67,2016,2,0,0,0,33990000
+Ikorodu,Flat,1,1,99,1982,0,0,0,1,8070000
+Victoria Island,Semi-Detached Duplex,6,7,403,1980,3,0,0,1,326760000
+Ikeja,Detached Duplex,8,8,521,1996,4,1,0,0,261930000
+Ikoyi,Terrace,3,3,194,2008,1,0,0,0,211010000
+Surulere,Semi-Detached Duplex,3,3,277,2018,1,1,0,0,110270000
+Banana Island,Semi-Detached Duplex,3,2,282,1981,1,0,0,0,328800000
+Magodo,Terrace,5,6,229,2017,3,1,0,1,131840000
+Victoria Island,Flat,2,3,114,1997,0,1,0,1,93500000
+Ojodu,Detached Duplex,8,7,570,1981,3,0,0,0,156740000
+Ikeja GRA,Penthouse,6,6,441,2010,5,0,0,0,441000000
+Ojodu,Flat,1,2,115,2001,1,0,0,1,25670000
+Surulere,Semi-Detached Duplex,6,5,395,2021,2,0,0,1,152030000
+Lekki,Semi-Detached Duplex,4,3,231,2006,2,0,0,1,122230000
+Ikeja,Detached Duplex,5,5,340,1989,3,1,0,1,171640000
+Ikeja GRA,Detached Duplex,6,5,419,1989,3,1,0,1,371780000
+Lekki,Flat,1,2,71,1991,1,0,0,1,23660000
+Ikeja GRA,Terrace,2,1,171,2008,1,0,0,0,105400000
+Ojodu,Flat,2,3,188,1998,3,0,0,1,41770000
+Lekki,Flat,1,2,100,1998,0,0,0,1,37870000
+Ikorodu,Flat,3,2,122,2025,2,0,0,1,20760000
+Gbagada,Flat,1,1,165,2014,0,1,0,1,58780000
+Ikorodu,Detached Duplex,4,5,352,2019,2,0,0,1,79940000
+Yaba,Penthouse,2,3,197,1983,0,0,0,0,72910000
+Yaba,Flat,1,2,74,2022,0,0,0,1,28220000
+Ikoyi,Detached Duplex,8,7,609,1985,4,1,0,1,918880000
+Lekki,Detached Duplex,4,5,354,1981,2,0,0,0,163520000
+Ikeja,Bungalow,4,4,365,1980,2,0,0,1,87780000
+Yaba,Semi-Detached Duplex,6,6,310,1993,3,0,0,1,119270000
+Banana Island,Semi-Detached Duplex,3,4,232,2020,0,0,0,0,440510000
+Ikeja GRA,Terrace,3,2,153,1999,0,1,0,1,87630000
+Lekki,Flat,1,2,114,2004,1,0,0,0,48370000
+Yaba,Detached Duplex,4,3,319,2003,1,1,0,0,156800000
+Yaba,Detached Duplex,8,8,668,1999,4,0,1,1,434560000
+Ajah,Terrace,5,4,304,2004,3,0,0,1,100340000
+Gbagada,Bungalow,3,2,320,1985,1,0,0,0,79470000
+Ojodu,Flat,3,3,134,1992,1,0,0,1,27030000
+Banana Island,Terrace,3,4,237,2015,2,1,0,0,418280000
+Lekki,Semi-Detached Duplex,4,4,285,1988,2,1,0,1,127130000
+Surulere,Flat,1,1,83,2011,0,0,0,0,21810000
+Lekki Phase 1,Bungalow,4,3,265,1998,4,1,0,0,157300000
+Ikoyi,Bungalow,3,4,259,2015,1,0,0,0,260890000
+Ikeja GRA,Detached Duplex,8,8,619,1990,4,0,0,0,457040000
+Yaba,Flat,1,2,71,2016,0,1,0,0,26070000
+Ikorodu,Flat,2,1,142,2019,2,0,0,1,20600000
+Ikeja,Flat,3,2,181,1989,2,0,1,1,59110000
+Ikoyi,Terrace,2,2,243,1989,2,1,0,1,228320000
+Ikoyi,Bungalow,2,1,169,1987,0,0,0,0,114450000
+Banana Island,Detached Duplex,4,5,298,2023,2,0,1,1,765770000
+Victoria Island,Terrace,4,5,288,2005,2,0,0,0,268890000
+Lekki Phase 1,Flat,1,1,83,2000,0,0,0,1,46460000
+Ikoyi,Detached Duplex,6,7,444,2019,3,0,0,1,825410000
+Ikeja,Semi-Detached Duplex,3,3,302,2001,1,1,0,1,129070000
+Banana Island,Flat,1,1,95,2010,0,0,0,1,104740000
+Lekki,Flat,4,3,142,2008,0,0,0,1,61920000
+Ikeja GRA,Penthouse,4,3,254,2018,1,0,1,1,244180000
+Ikeja,Flat,1,1,207,1982,1,1,0,0,57100000
+Ajah,Flat,2,3,146,1991,0,1,1,1,37530000
+Ikorodu,Flat,3,3,198,1991,1,0,0,1,20590000
+Ikeja,Flat,2,2,153,2003,0,0,0,1,45880000
+Surulere,Terrace,4,5,194,2007,1,0,0,1,60710000
+Ikorodu,Semi-Detached Duplex,4,5,245,2008,2,0,0,0,38760000
+Magodo,Penthouse,7,8,471,2009,3,1,1,1,426680000
+Ojodu,Flat,2,1,164,1993,1,1,0,1,32110000
+Ojodu,Detached Duplex,6,7,516,1980,3,0,0,0,133740000
+Surulere,Semi-Detached Duplex,3,2,235,2001,2,0,0,0,67950000
+Gbagada,Detached Duplex,8,7,528,1990,4,0,1,0,215190000
+Festac,Flat,3,2,194,1995,1,1,0,0,35220000
+Lekki,Flat,2,2,65,2011,1,0,0,1,32390000
+Ojodu,Flat,4,4,189,2021,2,0,0,1,55330000
+Gbagada,Flat,1,2,138,2009,2,0,0,1,41710000
+Ikorodu,Flat,1,2,98,1985,0,0,0,0,8160000
+Magodo,Flat,1,1,92,2012,0,0,0,1,32220000
+Lekki Phase 1,Terrace,4,3,260,2011,2,1,0,1,206960000
+Lekki Phase 1,Flat,2,1,88,1997,0,1,0,1,54920000
+Lekki Phase 1,Detached Duplex,6,7,431,1981,3,0,0,0,311070000
+Victoria Island,Flat,2,1,122,1997,1,0,0,1,85690000
+Lekki,Semi-Detached Duplex,3,2,256,2002,0,0,0,1,115930000
+Ajah,Terrace,6,5,348,2011,3,0,0,0,109350000
+Yaba,Penthouse,5,5,269,2025,3,0,0,0,151270000
+Banana Island,Flat,2,3,135,2015,1,0,0,1,202450000
+Surulere,Penthouse,4,5,315,2019,3,0,0,1,158970000
+Ajah,Detached Duplex,8,7,576,1994,5,0,1,1,253670000
+Festac,Detached Duplex,8,7,541,1997,5,0,0,0,181400000
+Lekki,Penthouse,5,6,366,1992,2,0,0,0,238180000
+Festac,Flat,2,2,166,2012,1,0,0,1,33940000
+Surulere,Flat,2,2,126,1986,1,1,0,1,32780000
+Ajah,Detached Duplex,6,5,405,1987,3,0,1,0,122930000
+Banana Island,Semi-Detached Duplex,4,5,354,2000,3,0,0,0,550510000
+Ikeja,Flat,2,3,157,1982,2,0,0,1,37790000
+Banana Island,Terrace,2,1,156,1985,0,0,0,1,166540000
+Lekki Phase 1,Semi-Detached Duplex,6,5,405,2011,3,0,0,1,340660000
+Ikeja,Detached Duplex,8,8,607,1997,3,1,1,1,405290000
+Banana Island,Flat,2,2,165,2010,1,0,0,1,248740000
+Banana Island,Flat,1,2,75,2024,0,1,0,0,112880000
+Ikorodu,Penthouse,4,4,211,2009,2,0,0,0,37160000
+Festac,Detached Duplex,8,7,694,1989,3,0,1,0,200450000
+Surulere,Terrace,5,5,332,2006,2,0,0,1,117870000
+Magodo,Terrace,2,2,231,2005,2,0,0,1,99360000
+Gbagada,Semi-Detached Duplex,3,2,229,1986,2,1,0,1,82820000
+Lekki,Flat,2,2,135,1984,0,0,0,1,42640000
+Ikeja,Detached Duplex,8,9,645,1991,4,0,1,1,379380000
+Gbagada,Bungalow,2,1,133,2009,0,0,0,1,39190000
+Victoria Island,Penthouse,6,5,474,2018,4,0,1,1,883450000
+Lekki,Terrace,4,5,340,1993,2,1,0,1,175430000
+Ikeja,Bungalow,5,5,364,1996,3,0,0,1,128730000
+Surulere,Flat,1,1,80,1993,0,0,0,1,17330000
+Yaba,Flat,2,1,145,2000,1,0,0,0,41150000
+Surulere,Flat,3,2,209,1981,1,0,0,1,45560000
+Festac,Flat,2,1,158,1984,1,1,0,0,24880000
+Lekki Phase 1,Flat,4,4,183,1998,2,1,0,1,136720000
+Ikeja GRA,Terrace,4,5,323,1982,3,1,0,1,200960000
+Festac,Bungalow,1,1,197,2008,1,1,0,0,51170000
+Ikoyi,Detached Duplex,8,7,649,2016,4,0,0,1,1165470000
+Banana Island,Semi-Detached Duplex,3,4,262,2022,1,0,0,0,442850000
+Ikeja,Semi-Detached Duplex,5,5,403,1988,1,1,0,1,187570000
+Lekki Phase 1,Semi-Detached Duplex,5,5,321,2001,2,0,0,1,224840000
+Ikeja GRA,Terrace,4,5,285,1990,3,0,0,1,160570000
+Gbagada,Flat,3,3,194,1985,1,0,0,1,49950000
+Ajah,Penthouse,6,6,450,2021,3,0,0,0,238640000
+Gbagada,Flat,1,2,68,1982,0,0,0,1,16610000
+Ikorodu,Semi-Detached Duplex,3,4,232,2004,0,0,0,1,38160000
+Lekki Phase 1,Bungalow,2,3,129,1990,0,0,0,1,58360000
+Ikeja GRA,Bungalow,2,2,219,2010,1,0,0,1,110790000
+Magodo,Semi-Detached Duplex,5,5,328,1998,2,0,0,1,185120000
+Surulere,Detached Duplex,7,6,491,1998,3,0,0,1,222000000
+Lekki Phase 1,Flat,1,1,118,1991,1,1,0,1,64560000
+Gbagada,Detached Duplex,8,7,717,2018,3,0,0,1,394580000
+Victoria Island,Penthouse,5,4,429,2008,4,1,1,0,697110000
+Ikoyi,Flat,1,1,98,1989,0,0,0,0,77160000
+Magodo,Penthouse,4,3,292,2015,1,1,0,0,203130000
+Surulere,Flat,1,1,62,1980,0,0,0,1,13060000
+Ikeja,Flat,3,2,160,2013,2,1,0,0,56320000
+Ikeja GRA,Semi-Detached Duplex,5,6,367,2001,2,1,0,1,293130000
+Magodo,Flat,1,1,125,1996,3,0,0,0,40520000
+Surulere,Flat,2,2,68,2003,0,0,0,1,18350000
+Victoria Island,Flat,2,3,146,2022,1,1,0,0,158530000
+Surulere,Detached Duplex,8,7,655,2023,5,0,1,1,383330000
+Ikeja,Bungalow,4,5,316,1988,2,0,1,0,105760000
+Yaba,Flat,2,2,177,2000,2,0,0,1,62570000
+Ajah,Bungalow,2,3,129,1989,2,1,0,0,26560000
+Ikeja,Terrace,4,3,195,1982,4,0,0,1,61390000
+Banana Island,Terrace,3,3,196,2001,1,1,0,1,308560000
+Gbagada,Flat,1,1,72,2016,0,1,0,1,26120000
+Lekki,Bungalow,5,4,353,1998,2,1,0,1,171690000
+Ajah,Terrace,4,4,328,2012,3,0,0,1,107090000
+Ikorodu,Flat,2,2,209,2008,1,0,0,0,20230000
+Festac,Terrace,3,3,277,1981,0,0,0,0,44380000
+Banana Island,Detached Duplex,6,6,377,2010,2,1,1,1,839780000
+Victoria Island,Flat,4,3,207,1982,2,1,0,1,147500000
+Lekki Phase 1,Flat,3,3,172,2001,2,1,0,1,121200000
+Festac,Terrace,3,2,189,2019,2,0,0,1,43490000
+Gbagada,Bungalow,3,4,182,2023,2,0,0,1,62480000
+Ikoyi,Penthouse,4,3,256,2010,2,0,0,0,372650000
+Gbagada,Semi-Detached Duplex,6,5,344,1980,3,0,0,1,107980000
+Festac,Bungalow,6,6,390,1988,3,0,0,1,78640000
+Gbagada,Semi-Detached Duplex,5,5,349,2015,2,1,0,1,179310000
+Gbagada,Flat,1,1,63,2008,1,0,0,1,18230000
+Ojodu,Semi-Detached Duplex,3,3,257,2000,1,0,0,1,79550000
+Ikoyi,Flat,1,2,78,1986,1,1,0,0,64270000
+Ikoyi,Semi-Detached Duplex,5,6,359,2020,4,0,0,1,519600000
+Lekki,Terrace,2,1,168,2019,2,0,0,1,82560000
+Ikoyi,Terrace,4,4,284,1981,2,1,0,0,249030000
+Festac,Detached Duplex,8,7,652,1987,3,1,1,0,211960000
+Lekki Phase 1,Flat,4,4,195,2025,2,0,0,1,148430000
+Ikeja,Semi-Detached Duplex,2,2,246,1985,2,0,0,0,88540000
+Yaba,Flat,4,3,188,2013,2,1,0,0,78270000
+Ikorodu,Semi-Detached Duplex,4,3,284,1985,2,0,0,0,30780000
+Ojodu,Flat,2,3,215,2000,2,0,0,1,44370000
+Ikorodu,Terrace,2,1,173,1989,1,0,0,1,16810000
+Victoria Island,Flat,3,2,201,1999,2,0,0,1,162870000
+Ikeja,Detached Duplex,8,7,554,1992,4,0,1,1,368400000
+Ikoyi,Flat,1,2,99,2013,0,1,0,1,118920000
+Ajah,Detached Duplex,8,8,726,2005,4,1,0,0,321930000
+Banana Island,Flat,3,4,143,1988,2,0,0,0,148960000
+Lekki,Terrace,2,1,169,2022,1,0,0,1,81950000
+Festac,Flat,2,1,185,2017,0,0,0,1,39490000
+Victoria Island,Terrace,3,4,170,2024,0,0,0,1,177140000
+Magodo,Flat,4,3,177,2007,1,0,0,1,72810000
+Victoria Island,Terrace,4,4,299,1990,2,1,0,1,260500000
+Lekki Phase 1,Flat,1,2,188,1993,0,1,0,0,107540000
+Lekki,Penthouse,3,4,217,1987,3,0,1,1,130280000
+Ojodu,Terrace,5,5,283,1999,2,0,0,1,67230000
+Ajah,Detached Duplex,7,8,534,2018,3,0,1,1,264010000
+Ikeja GRA,Detached Duplex,8,9,580,2024,3,0,0,1,644670000
+Magodo,Detached Duplex,5,5,338,2017,3,0,0,0,224120000
+Ikeja,Flat,1,1,127,1989,1,1,0,1,42820000
+Ikorodu,Semi-Detached Duplex,4,5,335,2025,2,1,0,1,68900000
+Ikorodu,Semi-Detached Duplex,4,3,321,2025,1,0,0,1,58440000
+Ikeja,Flat,3,3,196,2019,1,1,1,1,83580000
+Victoria Island,Flat,1,1,80,1998,0,1,0,0,58990000
+Ikorodu,Terrace,4,3,309,1980,2,1,0,0,39230000
+Banana Island,Semi-Detached Duplex,2,1,226,2005,0,0,0,1,287470000
+Ikeja,Semi-Detached Duplex,5,6,356,1995,1,1,0,0,135320000
+Ikorodu,Terrace,4,3,257,1988,2,1,0,1,33890000
+Ojodu,Terrace,4,4,228,2021,3,1,0,1,86060000
+Ikoyi,Flat,1,1,115,1982,1,1,0,1,74790000
+Ikoyi,Flat,2,3,134,2004,2,0,0,1,137100000
+Banana Island,Flat,2,1,162,2008,0,0,0,0,168240000
+Ikorodu,Detached Duplex,4,4,288,2015,1,0,0,0,56280000
+Gbagada,Semi-Detached Duplex,3,2,281,2009,1,0,0,0,96490000
+Surulere,Bungalow,4,5,243,2012,3,0,0,1,83400000
+Magodo,Bungalow,5,6,383,1988,3,0,0,1,141640000
+Lekki,Semi-Detached Duplex,5,5,345,2020,4,0,0,0,223620000
+Ajah,Bungalow,3,3,223,2018,1,0,0,0,60140000
+Ikeja,Bungalow,5,4,316,2006,3,0,0,0,112840000
+Lekki Phase 1,Semi-Detached Duplex,4,3,254,1982,2,1,0,1,158180000
+Ajah,Semi-Detached Duplex,5,4,330,1990,3,0,0,1,84880000
+Ikoyi,Detached Duplex,8,9,594,2024,4,0,1,0,1028780000
+Ikoyi,Terrace,5,6,319,2016,3,0,0,1,477620000
+Yaba,Flat,1,1,128,2013,0,0,0,1,43780000
+Ikorodu,Semi-Detached Duplex,4,3,358,2003,3,0,0,0,58210000
+Surulere,Semi-Detached Duplex,4,5,307,1996,2,0,0,1,102230000
+Lekki Phase 1,Terrace,5,6,316,2018,2,1,0,0,278530000
+Ikeja GRA,Bungalow,4,4,220,2021,2,0,0,1,136770000
+Banana Island,Terrace,3,4,288,1999,1,0,0,0,372350000
+Ikeja,Detached Duplex,5,5,352,2021,2,0,1,0,221780000
+Ikeja,Terrace,2,2,261,1983,1,0,0,0,67210000
+Yaba,Terrace,4,4,241,2011,2,0,0,0,94420000
+Surulere,Semi-Detached Duplex,3,2,272,2008,2,0,0,0,88640000
+Surulere,Terrace,4,3,214,2007,1,0,0,1,66880000
+Ikeja GRA,Bungalow,4,4,211,2021,2,1,0,1,136620000
+Ikorodu,Detached Duplex,8,9,659,2023,5,0,0,0,174960000
+Festac,Semi-Detached Duplex,3,4,249,1996,2,0,0,0,53710000
+Surulere,Bungalow,6,6,388,2012,2,0,0,1,128360000
+Lekki Phase 1,Flat,3,3,190,2001,0,0,0,1,105540000
+Ojodu,Detached Duplex,8,8,739,1982,3,0,1,0,234290000
+Ikoyi,Terrace,4,4,226,2007,2,1,0,1,314310000
+Lekki,Detached Duplex,6,7,393,2018,4,0,0,0,293030000
+Lekki,Detached Duplex,8,8,729,2006,4,1,0,0,543100000
+Ikeja GRA,Flat,2,1,173,2005,0,0,0,0,81230000
+Victoria Island,Detached Duplex,5,5,392,2014,4,0,0,0,476590000
+Magodo,Semi-Detached Duplex,6,6,382,2019,2,1,0,0,228640000
+Banana Island,Terrace,4,3,317,2005,2,1,0,1,483050000
+Festac,Flat,2,2,84,2014,1,0,0,0,18480000
+Lekki Phase 1,Detached Duplex,8,8,618,2014,4,0,0,1,793070000
+Ikeja,Terrace,4,4,265,1997,3,1,1,1,135360000
+Lekki,Semi-Detached Duplex,4,3,326,2025,2,0,0,1,217130000
+Gbagada,Semi-Detached Duplex,4,4,220,2021,2,0,0,0,103050000
+Banana Island,Detached Duplex,8,8,735,2003,2,0,1,0,1680000000
+Ikeja,Detached Duplex,5,4,408,1992,2,0,0,0,156710000
+Ikoyi,Bungalow,3,3,201,1985,3,0,0,1,134990000
+Ojodu,Penthouse,4,4,260,2003,3,0,0,1,95630000
+Banana Island,Bungalow,5,5,301,2005,3,0,0,1,451760000
+Lekki,Detached Duplex,8,9,680,2023,5,0,0,0,543620000
+Gbagada,Semi-Detached Duplex,5,5,366,2015,4,1,0,1,216260000
+Surulere,Semi-Detached Duplex,4,5,320,2001,2,0,0,1,121380000
+Banana Island,Flat,2,3,112,2017,0,1,0,0,171320000
+Surulere,Bungalow,5,4,337,1994,3,0,0,0,84640000
+Banana Island,Detached Duplex,8,7,733,2023,4,0,1,1,1988480000
+Lekki Phase 1,Terrace,4,5,325,2013,2,0,0,0,244140000
+Ikoyi,Penthouse,3,3,184,2019,0,0,1,0,331940000
+Surulere,Flat,3,3,131,2006,1,1,0,1,47550000
+Ojodu,Terrace,3,2,271,1984,1,0,0,1,60900000
+Ikeja GRA,Flat,4,5,205,1980,4,0,0,1,108550000
+Ikeja,Flat,3,2,170,2025,3,0,0,0,65730000
+Festac,Bungalow,6,7,398,2012,4,1,0,1,130650000
+Banana Island,Detached Duplex,8,7,608,2024,5,1,0,1,1812420000
+Banana Island,Terrace,4,4,269,1986,3,1,0,0,380050000
+Ajah,Flat,3,3,208,2016,2,0,0,1,62160000
+Lekki,Bungalow,3,3,255,1983,0,0,0,1,80480000
+Ikorodu,Bungalow,4,5,214,2013,1,1,0,1,29730000
+Gbagada,Semi-Detached Duplex,3,4,217,1982,1,0,0,1,63430000
+Victoria Island,Terrace,4,4,236,1999,2,1,0,0,258810000
+Ajah,Flat,3,4,180,1984,2,0,0,0,36540000
+Ajah,Flat,2,2,84,1997,1,0,0,0,18700000
+Magodo,Bungalow,5,6,298,2022,4,1,0,1,180470000
+Banana Island,Semi-Detached Duplex,5,6,321,2014,1,1,0,1,659320000
+Yaba,Terrace,2,3,160,1999,1,0,0,1,56670000
+Yaba,Flat,2,1,174,2011,1,0,0,0,59920000
+Lekki,Semi-Detached Duplex,5,4,283,1996,3,1,0,1,140370000
+Surulere,Detached Duplex,6,7,474,1988,2,0,0,1,147820000
+Ikorodu,Flat,1,1,79,2012,0,0,0,0,8980000
+Ojodu,Flat,4,5,171,2022,0,0,0,1,43040000
+Yaba,Terrace,4,3,290,2008,1,0,0,1,102440000
+Ikeja GRA,Flat,1,2,102,2021,2,0,0,0,59060000
+Magodo,Detached Duplex,8,8,592,1989,4,0,0,1,323860000
+Ikeja GRA,Terrace,5,4,309,2001,2,0,0,0,193840000
+Festac,Flat,1,1,140,1987,0,1,0,0,19600000
+Ikeja,Bungalow,3,4,197,1991,0,0,0,1,54590000
+Ojodu,Semi-Detached Duplex,7,8,396,2010,3,1,0,0,161400000
+Ikoyi,Detached Duplex,8,9,577,1986,4,1,0,1,923090000
+Gbagada,Flat,2,2,188,2008,1,0,0,1,54870000
+Lekki,Semi-Detached Duplex,3,2,262,1985,2,0,0,0,98900000
+Gbagada,Penthouse,5,4,372,1982,3,0,1,1,172920000
+Festac,Flat,1,1,127,2005,1,1,0,1,28650000
+Gbagada,Semi-Detached Duplex,5,4,404,2016,1,0,0,1,179940000
+Ojodu,Penthouse,2,3,283,1988,0,1,0,1,98620000
+Lekki Phase 1,Flat,2,1,184,2001,1,0,0,0,93000000
+Lekki,Terrace,6,6,335,2007,3,1,0,1,215320000
+Surulere,Semi-Detached Duplex,6,7,363,2019,2,0,0,0,170010000
+Lekki Phase 1,Detached Duplex,8,8,738,1995,4,1,0,1,690930000
+Lekki,Detached Duplex,7,6,471,2008,3,0,0,0,327130000
+Gbagada,Semi-Detached Duplex,5,6,356,2009,3,0,0,1,156310000
+Lekki Phase 1,Detached Duplex,7,7,542,2020,4,0,0,0,588240000
+Lekki Phase 1,Flat,3,4,193,2025,1,1,0,0,132240000
+Gbagada,Flat,4,3,218,1996,2,0,0,0,61840000
+Banana Island,Semi-Detached Duplex,4,3,212,2023,4,0,0,1,404310000
+Victoria Island,Penthouse,2,2,208,2013,1,0,0,0,278280000
+Ikeja,Terrace,3,4,334,2019,2,0,0,1,160800000
+Magodo,Flat,3,2,184,1988,3,0,0,0,56100000
+Ikeja,Flat,1,1,91,2016,1,0,0,1,39020000
+Lekki,Bungalow,3,4,171,1982,1,0,1,1,63190000
+Ikorodu,Detached Duplex,8,7,567,2014,4,1,0,1,174770000
+Surulere,Flat,1,1,81,2010,1,0,0,1,21160000
+Ikeja GRA,Semi-Detached Duplex,5,5,370,2008,3,0,0,0,258040000
+Ojodu,Flat,2,2,103,2020,0,0,0,0,25990000
+Ikoyi,Terrace,4,4,257,1996,3,0,0,1,241360000
+Lekki Phase 1,Terrace,3,3,205,2000,1,0,0,0,118830000
+Festac,Semi-Detached Duplex,4,4,327,2003,2,0,0,1,82010000
+Victoria Island,Detached Duplex,8,9,646,2018,4,0,0,1,1134430000
+Ojodu,Flat,2,2,168,1988,3,0,0,1,31810000
+Victoria Island,Flat,3,3,208,2020,1,1,0,0,197780000
+Lekki Phase 1,Terrace,2,2,158,2006,1,0,0,0,97770000
+Ajah,Terrace,5,6,328,2005,3,1,0,1,124770000
+Lekki,Semi-Detached Duplex,2,1,210,1999,0,0,1,1,114900000
+Ikeja GRA,Terrace,3,4,199,2007,3,0,0,0,103110000
+Surulere,Flat,2,2,98,2008,0,1,0,1,30930000
+Lekki Phase 1,Terrace,2,1,150,1993,1,0,0,1,73960000
+Ikoyi,Penthouse,4,5,336,2010,2,0,1,1,634320000
+Surulere,Detached Duplex,8,8,544,2019,5,0,0,1,326080000
+Ikorodu,Bungalow,1,1,137,2020,0,0,0,1,15230000
+Ikoyi,Terrace,4,3,278,1984,2,0,0,1,278370000
+Ajah,Flat,1,1,95,1987,0,0,0,0,17040000
+Lekki Phase 1,Flat,1,1,76,2001,1,0,0,1,37180000
+Gbagada,Flat,2,3,204,1983,1,0,0,1,55860000
+Ikeja,Detached Duplex,5,4,363,2000,2,0,0,1,176370000
+Magodo,Terrace,4,5,214,1983,2,1,0,1,92290000
+Ajah,Flat,1,1,68,2004,1,0,0,0,16200000
+Lekki Phase 1,Detached Duplex,7,8,483,2017,5,0,0,0,515480000
+Victoria Island,Detached Duplex,8,9,716,2019,4,0,0,1,1329400000
+Gbagada,Flat,2,3,89,1989,0,1,0,1,30340000
+Surulere,Terrace,6,7,311,1987,3,0,0,1,95840000
+Banana Island,Bungalow,4,3,340,2024,2,0,1,1,655910000
+Ikorodu,Bungalow,4,5,331,2017,4,1,0,0,58850000
+Ajah,Terrace,2,3,185,2019,1,0,0,1,54070000
+Festac,Terrace,5,4,314,2003,3,0,0,1,77300000
+Ojodu,Bungalow,5,6,357,2004,4,0,0,0,89280000
+Magodo,Flat,1,2,106,2005,1,0,0,0,39390000
+Ikeja,Terrace,2,1,154,2022,1,0,0,0,54170000
+Banana Island,Terrace,4,4,259,2014,3,0,0,0,399200000
+Banana Island,Terrace,5,5,277,2010,3,0,0,0,414200000
+Surulere,Flat,2,2,161,2014,1,0,0,1,55810000
+Ikorodu,Bungalow,4,4,177,2021,2,1,0,1,27300000
+Ojodu,Terrace,3,2,233,2006,2,0,0,1,61930000
+Yaba,Flat,1,1,127,2011,1,0,0,1,39590000
+Ikoyi,Flat,2,2,180,2005,1,1,0,1,165110000
+Banana Island,Penthouse,5,6,279,2005,4,0,1,1,713300000
+Ikoyi,Terrace,3,2,220,1986,1,0,0,1,164910000
+Ikoyi,Flat,3,3,166,2014,1,0,0,0,170730000
+Yaba,Flat,1,1,149,2001,1,0,0,0,47540000
+Ikeja GRA,Bungalow,2,1,181,1991,0,1,0,1,82800000
+Victoria Island,Penthouse,3,3,210,2007,1,0,0,0,276950000
+Ojodu,Detached Duplex,8,9,684,2011,4,1,0,0,315080000
+Surulere,Terrace,3,3,237,1980,1,1,0,0,58130000
+Ikeja GRA,Terrace,3,3,212,1996,1,0,0,1,106510000
+Surulere,Bungalow,6,6,309,2013,4,0,0,1,100070000
+Ikeja,Penthouse,6,7,438,1993,2,0,1,0,291510000
+Magodo,Flat,1,1,71,1988,0,1,0,0,26790000
+Magodo,Flat,1,1,63,1996,1,1,0,0,23630000
+Victoria Island,Detached Duplex,8,7,571,1988,4,0,0,0,662040000
+Surulere,Bungalow,3,4,179,2002,1,0,0,0,51440000
+Ojodu,Detached Duplex,8,9,520,1988,6,1,1,0,223600000
+Magodo,Flat,1,2,95,2003,0,0,0,1,31690000
+Ajah,Terrace,4,5,297,2004,2,0,0,0,74410000
+Ikeja GRA,Flat,2,1,208,2025,1,0,0,0,108030000
+Lekki,Flat,1,2,150,1980,2,1,0,1,48520000
+Victoria Island,Semi-Detached Duplex,3,4,236,2003,1,0,0,1,236600000
+Ojodu,Semi-Detached Duplex,5,4,396,1984,3,1,0,0,95960000
+Ikorodu,Terrace,4,5,283,1980,2,0,0,1,32710000
+Yaba,Bungalow,1,1,135,1995,1,1,0,1,43110000
+Victoria Island,Bungalow,4,3,352,2011,1,1,0,1,375980000
+Magodo,Flat,3,3,196,1989,2,0,0,0,61630000
+Magodo,Terrace,2,1,182,1992,1,1,0,1,65250000
+Magodo,Penthouse,6,6,409,2014,4,1,0,0,281980000
+Victoria Island,Detached Duplex,5,4,374,1990,3,0,0,0,371190000
+Ikoyi,Detached Duplex,8,9,651,2022,5,1,0,1,1466320000
+Ikeja,Semi-Detached Duplex,5,6,268,1985,2,0,0,1,90780000
+Yaba,Penthouse,5,5,265,2010,2,1,0,0,155010000
+Gbagada,Terrace,5,5,284,2014,3,0,0,0,119900000
+Surulere,Flat,1,1,88,1998,0,0,0,1,22020000
+Ojodu,Flat,3,4,108,1993,0,1,0,0,26760000
+Lekki Phase 1,Semi-Detached Duplex,4,4,277,2012,3,0,0,1,235480000
+Victoria Island,Terrace,4,5,220,2020,1,0,0,1,245290000
+Magodo,Penthouse,6,6,400,1995,2,0,0,1,227360000
+Ikeja,Semi-Detached Duplex,4,3,325,2005,3,0,0,1,140590000
+Surulere,Detached Duplex,7,7,486,2003,4,0,0,1,239870000
+Ikorodu,Flat,2,3,143,1983,0,0,0,1,13430000
+Magodo,Bungalow,3,4,180,1996,0,0,0,1,65960000
+Festac,Detached Duplex,6,6,550,1991,4,0,1,0,140340000
+Lekki Phase 1,Bungalow,5,5,278,2013,2,0,1,1,237870000
+Ikorodu,Detached Duplex,8,7,518,2006,3,0,0,1,121300000
+Ojodu,Detached Duplex,5,4,330,2008,1,1,1,0,123940000
+Gbagada,Semi-Detached Duplex,4,3,306,2015,2,1,0,0,134610000
+Ikoyi,Flat,3,3,169,2005,2,1,0,1,176820000
+Magodo,Terrace,4,3,252,2022,2,0,0,1,127260000
+Gbagada,Bungalow,3,3,233,2014,2,0,0,0,71630000
+Ikeja,Semi-Detached Duplex,5,4,315,1999,3,0,0,1,126460000
+Ikorodu,Terrace,2,2,157,1995,1,0,0,1,19000000
+Lekki,Flat,2,2,158,2008,0,1,0,1,78650000
+Festac,Detached Duplex,8,7,643,2006,4,0,1,0,267240000
+Magodo,Flat,1,2,113,2017,0,0,0,1,42590000
+Ikoyi,Flat,3,3,179,2009,2,1,0,1,215090000
+Ojodu,Terrace,2,3,201,2011,1,0,0,0,49740000
+Victoria Island,Penthouse,2,1,185,1985,1,0,0,0,161190000
+Ojodu,Semi-Detached Duplex,5,4,414,1991,3,0,0,0,117870000
+Ikoyi,Terrace,2,1,169,2002,0,0,1,0,160970000
+Ajah,Flat,2,3,111,1987,3,0,0,1,23140000
+Ikorodu,Bungalow,6,7,343,2024,1,0,0,1,56050000
+Ikorodu,Flat,1,1,88,1983,0,0,0,0,8020000
+Yaba,Flat,3,2,104,2012,1,1,0,1,41700000
+Magodo,Flat,2,2,60,2025,1,0,1,0,30270000
+Ikeja,Terrace,5,4,319,2025,2,0,1,1,142300000
+Gbagada,Semi-Detached Duplex,2,1,202,2013,0,0,0,0,67130000
+Ikeja,Terrace,4,3,287,2012,2,0,0,1,116150000
+Magodo,Detached Duplex,8,9,659,1983,4,1,0,0,331090000
+Ikoyi,Penthouse,3,3,209,2002,2,1,0,0,329900000
+Ikeja GRA,Semi-Detached Duplex,3,3,280,2003,1,0,0,0,183490000
+Ikeja GRA,Penthouse,6,7,373,2013,3,0,0,0,377450000
+Surulere,Terrace,2,2,166,1982,2,1,0,0,38670000
+Lekki,Flat,3,3,188,2024,2,0,0,0,85700000
+Ikoyi,Bungalow,3,3,234,2022,3,0,1,1,306870000
+Gbagada,Flat,4,5,212,2010,2,0,0,0,72570000
+Ojodu,Flat,2,3,128,1996,2,0,0,1,30210000
+Festac,Flat,2,3,115,1995,1,0,0,1,25040000
+Victoria Island,Semi-Detached Duplex,3,2,230,2014,1,0,1,1,247420000
+Festac,Terrace,4,5,235,2009,2,0,0,1,68870000
+Ajah,Flat,3,2,203,1999,0,0,0,0,47010000
+Surulere,Detached Duplex,6,5,458,2009,4,1,0,1,234540000
+Victoria Island,Semi-Detached Duplex,5,6,361,2013,3,1,0,1,434430000
+Ikeja GRA,Flat,1,1,105,2015,0,1,0,1,66680000
+Victoria Island,Detached Duplex,8,9,586,1998,4,0,0,0,837930000
+Victoria Island,Bungalow,5,4,276,1982,2,1,0,0,210060000
+Ikeja,Semi-Detached Duplex,4,4,303,1995,1,1,0,0,130160000
+Victoria Island,Flat,2,1,84,2006,2,0,0,0,60760000
+Ajah,Semi-Detached Duplex,4,4,327,2023,2,0,0,1,140640000
+Ajah,Penthouse,7,8,432,2004,4,0,0,0,171590000
+Ikoyi,Flat,1,1,60,2011,2,1,0,0,60000000
+Yaba,Penthouse,7,6,498,2025,4,0,0,0,309440000
+Surulere,Flat,3,2,196,1993,1,1,0,1,58720000
+Lekki,Flat,3,4,187,2001,1,0,0,0,73200000
+Gbagada,Detached Duplex,7,8,479,1994,5,0,0,1,220330000
+Ikorodu,Semi-Detached Duplex,3,2,281,2023,2,0,0,1,49850000
+Festac,Terrace,3,3,214,2024,1,1,0,1,61460000
+Ikeja,Detached Duplex,8,7,607,2014,3,1,1,0,455620000
+Gbagada,Penthouse,4,3,235,2002,3,0,1,1,138150000
+Ojodu,Detached Duplex,8,7,502,1996,6,1,1,0,237570000
+Surulere,Bungalow,4,5,268,1998,2,0,0,0,68420000
+Ikorodu,Bungalow,3,3,202,1981,1,0,0,0,17180000
+Yaba,Terrace,2,2,155,2017,2,0,0,0,68100000
+Ajah,Flat,3,3,211,1996,1,0,0,1,51150000
+Ikoyi,Flat,1,1,77,2004,1,0,0,0,65410000
+Victoria Island,Bungalow,4,4,374,1988,1,0,0,1,240370000
+Ajah,Bungalow,2,2,192,2024,2,0,0,0,46780000
+Surulere,Detached Duplex,8,7,600,2022,4,0,0,1,342540000
+Ajah,Semi-Detached Duplex,5,4,375,2000,2,1,0,0,134650000
+Banana Island,Semi-Detached Duplex,5,6,323,1988,2,1,0,1,622460000
+Yaba,Semi-Detached Duplex,5,5,409,2014,3,0,0,1,202540000
+Gbagada,Detached Duplex,8,9,591,2000,4,0,1,1,350370000
+Banana Island,Terrace,4,5,237,1997,3,0,0,0,368330000
+Ikorodu,Terrace,6,6,346,2018,2,1,0,1,67700000
+Magodo,Flat,2,3,102,1998,2,0,0,1,34170000
+Magodo,Terrace,3,3,164,1986,3,1,0,0,66240000
+Gbagada,Penthouse,3,4,193,2025,1,1,0,0,99320000
+Lekki,Penthouse,3,2,204,1992,1,1,0,0,131160000
+Ajah,Bungalow,2,3,206,2013,0,0,0,1,52320000
+Yaba,Terrace,3,4,207,2009,1,0,0,0,86160000
+Ojodu,Flat,3,3,172,1983,1,0,0,1,34320000
+Ikeja GRA,Penthouse,6,6,405,2021,2,1,0,0,512620000
+Ikoyi,Terrace,4,4,310,1990,4,1,0,1,333780000
+Lekki Phase 1,Flat,1,2,75,2007,0,0,0,1,48400000
+Lekki,Semi-Detached Duplex,3,4,222,2009,2,1,0,1,131530000
+Yaba,Bungalow,6,5,399,1980,3,1,0,0,124040000
+Ikeja GRA,Terrace,3,4,254,2005,1,0,0,1,153950000
+Lekki Phase 1,Terrace,4,3,250,1992,3,0,0,0,142840000
+Victoria Island,Flat,1,2,108,1980,0,1,0,1,78510000
+Ajah,Terrace,1,1,190,2009,2,0,0,1,44660000
+Ikoyi,Flat,1,1,126,2019,0,0,0,0,114020000
+Magodo,Semi-Detached Duplex,4,3,265,1997,2,0,0,0,104020000
+Ajah,Semi-Detached Duplex,4,5,343,1994,1,1,0,0,116210000
+Yaba,Semi-Detached Duplex,5,6,356,1995,4,1,0,1,184050000
+Yaba,Flat,3,4,173,1996,2,0,0,0,51130000
+Ikorodu,Bungalow,2,3,174,2000,2,1,0,0,17890000
+Magodo,Terrace,1,1,169,1991,1,0,0,1,57970000
+Surulere,Flat,1,2,69,2014,1,0,0,1,20750000
+Ojodu,Flat,3,4,211,2020,3,0,0,1,59480000
+Surulere,Bungalow,5,4,278,2024,3,0,0,1,98730000
+Ikeja GRA,Flat,2,2,147,1999,1,0,0,0,68920000
+Victoria Island,Bungalow,2,1,168,2013,2,0,0,1,144420000
+Magodo,Flat,1,1,86,2015,0,0,0,1,26970000
+Surulere,Detached Duplex,8,7,680,2017,5,0,0,1,325210000
+Yaba,Flat,2,1,151,2022,1,1,0,1,63350000
+Festac,Terrace,1,1,171,2002,0,0,0,1,32080000
+Ojodu,Flat,3,3,136,1994,2,0,0,1,32730000
+Gbagada,Semi-Detached Duplex,4,3,256,2014,1,1,0,0,116740000
+Victoria Island,Semi-Detached Duplex,6,5,398,2008,2,0,0,0,450830000
+Gbagada,Flat,1,1,73,1981,0,0,1,0,14660000
+Surulere,Detached Duplex,8,7,749,2018,4,0,1,1,442000000
+Ikeja,Terrace,4,4,215,2018,3,1,0,1,124710000
+Ikorodu,Flat,3,3,213,1992,0,0,0,1,22610000
+Ikoyi,Terrace,4,5,314,2020,1,0,0,1,380550000
+Ikeja,Flat,2,2,171,2012,3,1,1,1,78730000
+Magodo,Flat,2,1,149,2025,2,1,0,1,67580000
+Lekki Phase 1,Detached Duplex,7,7,581,2008,4,0,0,1,604870000
+Yaba,Bungalow,5,6,257,2016,3,1,0,1,114080000
+Surulere,Flat,2,3,141,1989,0,0,0,1,30610000
+Victoria Island,Bungalow,1,2,151,2003,0,0,0,0,103040000
+Banana Island,Semi-Detached Duplex,3,2,278,2019,2,0,0,1,523030000
+Ojodu,Semi-Detached Duplex,1,2,232,1999,0,1,0,0,59430000
+Ikeja GRA,Flat,1,1,164,2021,0,0,0,1,90140000
+Ikeja GRA,Semi-Detached Duplex,4,5,301,1985,2,0,0,0,184150000
+Lekki,Detached Duplex,7,6,465,2011,3,0,1,0,377050000
+Festac,Flat,2,1,145,2002,1,0,0,0,24610000
+Ikorodu,Detached Duplex,8,9,583,2009,3,0,1,0,138260000
+Gbagada,Semi-Detached Duplex,3,2,243,1995,1,0,0,1,77750000
+Ojodu,Bungalow,5,5,370,1986,3,0,0,1,78390000
+Lekki,Terrace,4,4,179,2022,3,1,0,0,108130000
+Ikorodu,Semi-Detached Duplex,4,4,208,1984,2,1,0,1,25530000
+Festac,Flat,1,1,178,2009,1,0,0,0,32680000
+Magodo,Terrace,4,4,236,2023,3,1,0,1,146030000
+Ikeja GRA,Semi-Detached Duplex,3,2,210,1996,1,0,0,1,128330000
+Surulere,Bungalow,2,2,164,2002,0,0,0,0,39080000
+Gbagada,Semi-Detached Duplex,5,4,356,2015,2,1,0,1,191400000
+Magodo,Semi-Detached Duplex,5,6,311,2009,3,1,0,1,185840000
+Ajah,Bungalow,2,2,166,1984,0,0,0,1,32220000
+Ikoyi,Detached Duplex,5,5,464,2016,2,0,0,0,626750000
+Surulere,Flat,2,1,199,1998,0,1,0,0,54340000
+Lekki Phase 1,Penthouse,5,5,400,2023,3,1,0,1,573200000
+Yaba,Semi-Detached Duplex,4,5,262,1992,1,0,0,0,93020000
+Ikorodu,Terrace,4,3,191,1986,2,0,0,1,21990000
+Surulere,Flat,1,2,145,1992,2,0,0,1,32110000
+Lekki Phase 1,Terrace,3,3,238,2021,1,1,0,1,180720000
+Surulere,Flat,2,2,170,2013,3,0,0,1,52770000
+Ikeja,Bungalow,1,1,148,1985,1,0,0,1,41940000
+Ikeja,Flat,2,2,197,1990,0,0,0,0,53860000
+Ikoyi,Flat,2,1,199,2017,1,0,0,1,233010000
+Ojodu,Detached Duplex,5,6,361,2011,2,0,0,0,130750000
+Yaba,Flat,2,2,146,1999,1,1,0,1,54190000
+Ojodu,Detached Duplex,8,9,705,2017,5,1,1,1,459170000
+Lekki Phase 1,Terrace,4,3,263,1997,1,0,0,1,159690000
+Ikeja GRA,Penthouse,5,5,421,2006,3,1,1,0,441260000
+Ajah,Detached Duplex,7,6,501,2002,3,1,0,0,218740000
+Lekki,Flat,1,2,182,2010,0,0,1,1,83710000
+Yaba,Flat,3,2,205,1986,3,0,1,1,62230000
+Magodo,Terrace,4,3,300,1986,2,0,0,0,98160000
+Magodo,Detached Duplex,8,7,747,2020,4,1,0,1,646880000
+Festac,Flat,3,3,137,2018,1,0,0,0,32950000
+Victoria Island,Semi-Detached Duplex,5,6,393,1996,4,1,0,0,489220000
+Lekki,Flat,1,2,104,2005,0,0,0,1,40830000
+Ajah,Terrace,5,5,337,2004,4,1,0,0,116420000
+Ajah,Bungalow,5,4,321,2019,4,1,0,0,113980000
+Lekki Phase 1,Detached Duplex,8,7,684,2024,4,0,1,1,973680000
+Victoria Island,Semi-Detached Duplex,4,4,361,2016,2,0,0,1,419240000
+Gbagada,Terrace,4,5,204,2009,2,0,0,0,75130000
+Ojodu,Flat,3,4,209,2023,3,1,0,0,72500000
+Ikorodu,Flat,4,4,199,1984,1,0,0,0,22760000
+Ikeja,Flat,2,2,79,1983,1,0,0,1,23570000
+Ikoyi,Penthouse,5,6,366,1980,3,1,0,0,538920000
+Gbagada,Flat,2,2,177,2011,2,0,0,1,55070000
+Ikeja,Detached Duplex,8,8,685,2014,5,0,1,1,481820000
+Yaba,Terrace,6,5,344,1986,3,0,0,1,112740000
+Lekki,Semi-Detached Duplex,4,5,253,1980,2,1,0,1,112240000
+Ikorodu,Bungalow,6,5,370,2020,2,0,0,1,61190000
+Magodo,Semi-Detached Duplex,3,2,270,2023,3,0,0,1,143160000
+Victoria Island,Detached Duplex,6,5,414,2005,2,0,1,0,461810000
+Gbagada,Semi-Detached Duplex,2,3,215,1984,1,1,0,0,75710000
+Ikeja,Detached Duplex,8,9,665,1983,4,0,0,0,350520000
+Ikoyi,Flat,2,3,171,1982,2,1,0,0,121070000
+Ikeja,Flat,3,4,152,2005,1,1,0,0,58760000
+Banana Island,Terrace,4,4,280,2001,0,1,0,0,449990000
+Ajah,Flat,4,5,204,2005,3,0,0,0,52500000
+Magodo,Flat,2,3,61,1980,1,1,1,1,22660000
+Ikeja GRA,Semi-Detached Duplex,4,5,300,2021,1,0,0,0,250430000
+Festac,Flat,3,2,205,1997,2,1,0,0,43240000
+Ikorodu,Detached Duplex,8,9,740,1992,4,0,0,1,142740000
+Lekki,Terrace,2,2,193,2005,1,0,0,0,80020000
+Ikoyi,Semi-Detached Duplex,5,4,282,2006,3,1,0,1,400560000
+Festac,Flat,2,1,147,1990,2,0,0,0,26920000
+Victoria Island,Flat,1,1,92,2015,0,0,1,0,77330000
+Lekki,Terrace,5,5,299,2016,3,0,0,0,152900000
+Ikeja GRA,Bungalow,3,2,256,2016,1,1,0,0,133390000
+Surulere,Semi-Detached Duplex,4,5,276,2018,1,0,1,0,107380000
+Ikoyi,Flat,3,2,195,2002,1,1,0,1,175540000
+Gbagada,Detached Duplex,8,9,625,2006,5,0,0,1,350590000
+Ikoyi,Flat,3,2,147,2009,2,1,0,0,160380000
+Ajah,Terrace,3,3,186,2019,2,1,0,1,71670000
+Banana Island,Flat,3,4,200,1991,3,0,0,1,204950000
+Ajah,Semi-Detached Duplex,4,3,276,1984,2,1,0,0,81140000
+Ikoyi,Semi-Detached Duplex,4,5,345,2017,2,0,0,0,431060000
+Magodo,Terrace,5,4,306,2024,2,0,0,1,164960000
+Ojodu,Detached Duplex,8,8,570,2007,4,1,1,0,246160000
+Lekki,Semi-Detached Duplex,3,2,255,2010,0,0,0,1,132820000
+Surulere,Flat,3,2,207,1984,2,0,0,1,51640000
+Gbagada,Detached Duplex,7,7,584,1989,4,0,1,1,270620000
+Surulere,Semi-Detached Duplex,3,3,258,1980,1,0,0,1,71670000
+Yaba,Penthouse,6,6,460,1991,4,0,1,1,271060000
+Ajah,Detached Duplex,8,8,615,2004,4,0,1,1,274060000
+Lekki Phase 1,Flat,1,1,90,2004,1,0,0,1,49830000
+Magodo,Flat,1,1,69,2020,1,0,0,0,26970000
+Ikeja,Semi-Detached Duplex,4,4,281,2025,3,1,0,0,188150000
+Yaba,Semi-Detached Duplex,5,5,386,2008,2,1,0,1,202350000
+Ikeja GRA,Penthouse,6,5,453,2005,3,0,0,1,433930000
+Magodo,Bungalow,3,4,215,2023,1,0,0,1,92180000
+Banana Island,Flat,2,1,141,2003,1,0,1,1,192460000
+Victoria Island,Semi-Detached Duplex,4,3,276,2022,3,0,0,1,313950000
+Ajah,Detached Duplex,8,9,736,2009,4,0,0,1,319850000
+Ikeja GRA,Flat,4,4,204,1989,2,0,0,0,97060000
+Lekki Phase 1,Bungalow,3,3,165,2000,1,0,0,1,89260000
+Ikeja,Flat,4,4,195,2013,3,0,0,1,92230000
+Ikeja,Flat,1,1,178,2015,2,0,0,0,59080000
+Lekki Phase 1,Semi-Detached Duplex,4,5,286,2012,1,0,0,0,222140000
+Banana Island,Terrace,3,4,235,2009,2,1,0,0,403320000
+Gbagada,Flat,2,3,63,2005,2,0,0,1,20320000
+Ikorodu,Flat,1,2,62,2024,0,1,0,0,8480000
+Ikeja GRA,Terrace,5,4,345,2008,2,0,0,1,248330000
+Yaba,Flat,3,4,172,1984,0,1,0,0,58930000
+Lekki,Terrace,3,3,165,1987,2,0,0,0,66950000
+Lekki Phase 1,Flat,3,3,175,2005,2,0,0,0,106420000
+Ikorodu,Terrace,2,2,242,2023,1,0,0,1,36340000
+Ojodu,Flat,2,1,160,1998,1,1,0,1,35340000
+Ikorodu,Flat,2,3,148,1999,1,1,0,1,20780000
+Lekki Phase 1,Flat,2,1,111,1993,1,0,0,1,55250000
+Ikorodu,Flat,4,5,193,2020,1,1,0,0,31250000
+Lekki Phase 1,Terrace,2,3,158,1996,1,0,0,1,96760000
+Magodo,Flat,2,2,185,2020,2,0,0,1,93330000
+Lekki Phase 1,Terrace,3,2,223,2021,1,0,0,0,122130000
+Banana Island,Terrace,3,3,250,2011,1,0,0,0,380060000
+Magodo,Terrace,5,4,248,1988,2,0,0,0,81240000
+Victoria Island,Penthouse,2,3,204,2004,0,0,1,1,232160000
+Banana Island,Detached Duplex,7,6,581,2020,4,0,1,1,1512470000
+Yaba,Semi-Detached Duplex,5,4,263,2011,2,0,0,1,114540000
+Banana Island,Flat,1,1,71,2002,2,0,0,1,88730000
+Banana Island,Terrace,3,3,245,2012,2,0,0,1,368320000
+Victoria Island,Flat,4,3,211,1986,2,0,0,1,153610000
+Banana Island,Flat,3,2,183,2008,2,0,0,0,273720000
+Yaba,Penthouse,5,4,329,2017,2,0,0,1,193350000
+Ikeja,Penthouse,4,5,338,1999,2,0,0,0,170510000
+Ajah,Flat,4,4,214,2016,1,0,0,0,61900000
+Ikeja,Flat,3,2,61,2013,3,1,0,1,26690000
+Magodo,Detached Duplex,5,6,321,2008,3,0,0,0,212010000
+Ojodu,Semi-Detached Duplex,6,6,404,2021,4,0,0,1,157420000
+Ikeja GRA,Bungalow,4,3,294,2001,2,0,0,0,158380000
+Ikorodu,Penthouse,5,5,355,2014,2,1,1,1,88340000
+Yaba,Flat,1,2,93,1982,1,1,0,1,23780000
+Lekki,Terrace,2,2,177,2025,2,0,0,0,94380000
+Lekki Phase 1,Flat,4,3,182,1982,2,1,0,0,91790000
+Ikeja GRA,Detached Duplex,7,7,534,2018,4,0,0,0,551730000
+Ikoyi,Semi-Detached Duplex,5,4,346,2011,4,0,0,1,481730000
+Ojodu,Semi-Detached Duplex,5,6,391,1984,2,0,0,0,99000000
+Ikeja,Semi-Detached Duplex,5,4,337,2007,3,0,1,1,180350000
+Ikorodu,Flat,2,3,130,2017,0,1,0,1,22820000
+Gbagada,Flat,1,2,142,2001,1,0,0,1,35680000
+Lekki Phase 1,Bungalow,3,4,242,1990,2,0,0,0,113430000
+Victoria Island,Flat,2,3,96,2001,0,0,0,1,73700000
+Ikeja GRA,Terrace,2,1,175,2004,1,0,0,0,84390000
+Lekki,Flat,3,3,164,2007,3,0,0,0,76600000
+Ikeja GRA,Terrace,2,2,196,1992,1,0,0,0,76470000
+Victoria Island,Flat,2,2,140,2004,1,0,0,1,110640000
+Lekki,Flat,3,3,117,1988,2,0,0,1,43900000
+Ikorodu,Penthouse,2,2,206,1991,0,0,0,0,26840000
+Lekki,Flat,1,2,68,2002,0,0,0,0,27440000
+Surulere,Detached Duplex,8,9,744,1995,4,0,0,0,300010000
+Lekki,Detached Duplex,8,9,633,2022,4,1,1,1,750170000
+Ikoyi,Terrace,3,4,210,1980,2,1,0,1,198790000
+Festac,Bungalow,7,7,381,1990,4,1,0,1,88580000
+Ojodu,Flat,3,4,191,2018,2,1,0,0,60040000
+Lekki,Flat,1,1,64,2015,0,1,0,0,31890000
+Lekki Phase 1,Terrace,2,1,197,2018,1,0,0,0,128440000
+Surulere,Terrace,2,3,152,1983,0,0,0,0,27770000
+Ikeja GRA,Detached Duplex,7,7,444,2002,3,0,0,1,369420000
+Ikeja GRA,Detached Duplex,8,7,542,1993,4,1,0,1,458740000
+Victoria Island,Semi-Detached Duplex,5,4,316,1990,3,0,0,1,264060000
+Surulere,Detached Duplex,6,6,457,1987,3,1,0,1,191440000
+Ikorodu,Flat,3,2,111,2016,2,1,0,0,16490000
+Banana Island,Detached Duplex,6,6,497,2017,3,0,0,1,1136340000
+Victoria Island,Penthouse,7,7,479,2006,4,1,0,1,765980000
+Ajah,Semi-Detached Duplex,5,4,364,2008,2,0,0,1,123840000
+Banana Island,Flat,2,2,66,2000,0,0,1,0,80150000
+Ikoyi,Bungalow,2,2,241,2010,1,0,0,1,205630000
+Ojodu,Terrace,5,6,344,2009,3,0,0,1,115190000
+Ikeja,Detached Duplex,6,6,369,2013,3,0,0,1,227460000
+Ikoyi,Detached Duplex,7,7,546,2021,4,1,1,1,1084670000
+Lekki,Semi-Detached Duplex,5,5,333,2007,2,0,0,1,198230000
+Ajah,Detached Duplex,6,6,385,2009,3,0,0,1,145460000
+Ikeja GRA,Bungalow,3,2,158,1994,1,0,0,0,62270000
+Ikeja,Bungalow,2,3,147,1992,2,0,0,1,43600000
+Ikorodu,Terrace,4,3,298,1984,2,1,0,1,35570000
+Ikorodu,Semi-Detached Duplex,6,5,376,2006,3,1,0,0,60010000
+Ikoyi,Bungalow,1,1,128,1997,0,1,0,0,106570000
+Ajah,Semi-Detached Duplex,5,5,327,2005,3,0,0,0,114170000
+Magodo,Flat,2,3,219,1984,0,0,0,1,70700000
+Ikeja GRA,Terrace,3,3,177,1998,0,0,0,0,83200000
+Gbagada,Bungalow,4,4,265,1997,2,0,0,1,78890000
+Lekki,Bungalow,2,1,236,1998,2,0,0,1,90190000
+Surulere,Semi-Detached Duplex,3,3,358,2009,1,0,0,0,135860000
+Ikoyi,Flat,2,3,150,2017,1,1,0,1,191670000
+Lekki,Flat,2,1,162,2005,2,0,0,1,63730000
+Ikoyi,Detached Duplex,6,6,428,2013,4,0,0,1,702010000
+Ojodu,Detached Duplex,8,8,615,2010,4,0,1,0,266280000
+Lekki Phase 1,Terrace,3,3,176,1983,2,0,0,1,108710000
+Gbagada,Terrace,3,4,163,2017,2,1,0,0,79170000
+Ojodu,Bungalow,4,4,299,2016,3,0,0,1,86100000
+Festac,Detached Duplex,8,8,679,2008,5,1,0,1,328680000
+Ojodu,Flat,3,2,156,2025,2,0,0,0,48640000
+Gbagada,Terrace,4,4,285,2003,2,1,0,1,128010000
+Ajah,Flat,3,4,219,1998,1,1,0,1,57280000
+Lekki,Terrace,2,2,236,1982,2,1,0,1,87640000
+Ikeja GRA,Flat,1,2,86,1992,0,0,0,0,31550000
+Ikeja,Semi-Detached Duplex,5,6,350,2020,3,1,1,1,242600000
+Lekki,Flat,3,4,190,2013,1,1,0,1,99190000
+Magodo,Bungalow,3,2,183,2012,2,0,0,0,62780000
+Ikoyi,Penthouse,3,3,237,2015,2,0,0,1,373150000
+Yaba,Flat,2,2,90,2015,0,1,0,0,33060000
+Lekki Phase 1,Terrace,3,2,254,2012,1,0,0,1,174000000
+Victoria Island,Bungalow,4,5,287,2023,2,1,0,0,310780000
+Victoria Island,Flat,3,3,190,2025,1,1,0,0,173080000
+Ojodu,Flat,3,2,175,1982,1,1,0,1,37580000
+Magodo,Flat,1,2,167,2018,0,0,0,1,75740000
+Ikeja GRA,Terrace,4,4,259,2020,2,0,0,1,170990000
+Ikeja,Bungalow,4,4,260,1987,2,0,0,0,68850000
+Banana Island,Flat,3,4,172,1990,1,1,0,0,202270000
+Ikeja,Flat,2,1,170,1998,1,1,0,0,53600000
+Ikoyi,Bungalow,4,3,234,1984,1,1,0,0,180700000
+Ikorodu,Detached Duplex,7,6,507,2002,2,0,1,0,104500000
+Lekki Phase 1,Terrace,4,3,255,2020,3,0,0,1,219060000
+Ikorodu,Semi-Detached Duplex,4,4,292,2023,2,1,0,0,60020000
+Lekki,Flat,2,2,107,2011,1,0,0,1,44860000
+Yaba,Penthouse,3,3,269,2019,1,0,0,1,147070000
+Banana Island,Flat,2,1,116,2004,1,1,0,1,162250000
+Yaba,Bungalow,2,3,146,2005,0,1,0,0,50660000
+Ikorodu,Semi-Detached Duplex,6,7,384,1988,4,0,0,0,52800000
+Festac,Detached Duplex,8,9,658,1983,3,1,0,1,213180000
+Banana Island,Detached Duplex,6,5,477,1985,3,0,0,0,811910000
+Banana Island,Flat,2,1,134,2003,2,0,0,0,137830000
+Yaba,Bungalow,4,3,319,2022,3,0,0,1,134870000
+Ikoyi,Flat,2,1,124,2012,2,1,0,1,125530000
+Yaba,Semi-Detached Duplex,5,4,309,2008,2,0,0,0,110250000
+Gbagada,Detached Duplex,8,7,648,2010,4,1,0,1,448280000
+Gbagada,Bungalow,5,5,397,2012,2,1,0,1,145020000
+Yaba,Flat,1,1,87,1983,0,0,0,0,20040000
+Victoria Island,Terrace,4,5,286,1999,2,1,0,1,316780000
+Ajah,Penthouse,5,4,373,1986,4,0,0,0,123210000
+Ajah,Detached Duplex,3,2,335,1992,0,0,1,1,98290000
+Lekki Phase 1,Bungalow,5,5,311,1987,2,0,0,0,151240000
+Magodo,Detached Duplex,8,7,647,1980,3,1,1,1,387310000
+Gbagada,Semi-Detached Duplex,6,5,413,2017,3,1,0,1,248660000
+Magodo,Flat,1,2,157,1986,0,1,0,1,47120000
+Ikeja GRA,Flat,4,3,190,1981,1,0,0,1,83770000
+Victoria Island,Semi-Detached Duplex,5,6,378,2020,4,0,0,0,471380000
+Gbagada,Penthouse,3,4,270,2008,1,0,1,0,149720000
+Surulere,Detached Duplex,8,8,556,1988,3,0,0,1,251790000
+Lekki Phase 1,Terrace,4,5,282,2003,2,1,0,1,239340000
+Festac,Detached Duplex,8,8,636,2017,3,0,1,1,271230000
+Ajah,Detached Duplex,7,6,490,1990,3,1,0,1,199380000
+Festac,Flat,2,2,157,1980,1,0,0,1,24160000
+Ikeja GRA,Bungalow,4,4,251,1990,3,0,0,0,114370000
+Ajah,Semi-Detached Duplex,5,6,407,2025,3,1,0,0,194180000
+Ikorodu,Semi-Detached Duplex,4,4,246,1994,3,1,0,1,41280000
+Lekki Phase 1,Terrace,5,6,319,1982,2,1,0,1,176160000
+Ikorodu,Flat,1,1,68,2002,0,1,0,0,8360000
+Gbagada,Bungalow,1,1,177,1996,0,0,0,1,42510000
+Ojodu,Detached Duplex,5,4,418,2009,3,1,1,0,174310000
+Lekki Phase 1,Flat,2,3,102,1998,0,0,0,1,58730000
+Ikeja,Bungalow,1,2,134,1990,1,1,0,0,39260000
+Yaba,Detached Duplex,8,7,680,1987,5,0,1,0,387860000

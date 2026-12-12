@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<div class="row g-4">
+  <div class="col-lg-8">
+    <h1 class="h3">About this project</h1>
+    <p>The <strong>House Price Prediction System</strong> estimates the market price of residential property in Lagos, Nigeria. It was built as the Group I project for the Department of Computer Science Python programming assignment.</p>
+
+    <h2 class="h5 mt-4">How the model works</h2>
+    <ol>
+      <li>The training dataset ({{ '{:,}'.format(info.n_samples) }} properties) is loaded from CSV and every row is validated.</li>
+      <li>Location and property type are one-hot encoded and numeric features are standardised.</li>
+      <li>Because prices are heavily right-skewed, the model learns the logarithm of the price.</li>
+      <li>Three algorithms are trained on 80% of the data and compared on the other 20%: {{ info.comparison.keys()|join(', ') }}.</li>
+      <li>The best one (<strong>{{ info.model_name }}</strong>, R² {{ '%.3f'|format(info.metrics.r2) }}) is cross-validated, refitted on all data and saved.</li>
+      <li>The likely range around each estimate comes from the spread of errors on the test set (about 80% of real prices fell inside it).</li>
+    </ol>
+
+    <h2 class="h5 mt-4">Features used</h2>
+    <p>Location, property type, bedrooms, bathrooms, size in square metres, year built, parking spaces, and whether the property is furnished, has a swimming pool or has 24-hour security.</p>
+
+    <h2 class="h5 mt-4">Important note</h2>
+    <p class="text-secondary">The training data is a synthetic dataset generated to follow realistic Lagos market patterns. Estimates are for learning and demonstration and are not professional valuations.</p>
+
+    <h2 class="h5 mt-4">JSON API</h2>
+    <p>Developers can use the REST API. For example:</p>
+<pre class="bg-white border rounded p-3 small"><code>curl -X POST {{ request.host_url }}api/predict \
+  -H "Content-Type: application/json" \
+  -d '{"location": "Lekki", "property_type": "Detached Duplex", "bedrooms": 4,
+       "bathrooms": 5, "size_sqm": 350, "year_built": 2018, "parking_spaces": 2,
+       "furnished": 0, "has_pool": 0, "has_security": 1}'</code></pre>
+    <p class="small text-secondary">Other endpoints: <code>GET /api/health</code>, <code>GET/POST /api/properties</code>, <code>GET/PUT/DELETE /api/properties/&lt;id&gt;</code>, <code>GET /api/predictions</code>, <code>GET /api/model</code>.</p>
+  </div>
+  <div class="col-lg-4">
+    <div class="card shadow-sm"><div class="card-body">
+      <h2 class="h6">Technology</h2>
+      <ul class="small mb-0">
+        <li>Python 3.10+</li>
+        <li>Flask web framework and Jinja2 templates</li>
+        <li>scikit-learn, pandas and NumPy for machine learning</li>
+        <li>SQLite database</li>
+        <li>Matplotlib, Seaborn and Chart.js for charts</li>
+        <li>Bootstrap 5 for the interface</li>
+        <li>pytest for automated tests</li>
+      </ul>
+    </div></div>
+  </div>
+</div>
+{% endblock %}

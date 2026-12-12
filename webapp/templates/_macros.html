@@ -1,0 +1,67 @@
+{% macro field_error(errors, name) -%}
+  {% if errors.get(name) %}<div class="invalid-feedback d-block">{{ name.replace('_', ' ')|capitalize }} {{ errors[name] }}.</div>{% endif %}
+{%- endmacro %}
+
+{% macro feature_fields(values, errors) %}
+<div class="row g-3">
+  <div class="col-md-6">
+    <label class="form-label" for="location">Location</label>
+    <select class="form-select {{ 'is-invalid' if errors.location }}" id="location" name="location" required>
+      {% for loc in LOCATIONS %}<option value="{{ loc }}" {{ 'selected' if values.location == loc }}>{{ loc }}</option>{% endfor %}
+    </select>
+    {{ field_error(errors, 'location') }}
+  </div>
+  <div class="col-md-6">
+    <label class="form-label" for="property_type">Property type</label>
+    <select class="form-select {{ 'is-invalid' if errors.property_type }}" id="property_type" name="property_type" required>
+      {% for t in PROPERTY_TYPES %}<option value="{{ t }}" {{ 'selected' if values.property_type == t }}>{{ t }}</option>{% endfor %}
+    </select>
+    {{ field_error(errors, 'property_type') }}
+  </div>
+  <div class="col-6 col-md-3">
+    <label class="form-label" for="bedrooms">Bedrooms</label>
+    <input class="form-control {{ 'is-invalid' if errors.bedrooms }}" type="number" id="bedrooms" name="bedrooms" min="1" max="10" step="1" value="{{ values.bedrooms }}" required>
+    {{ field_error(errors, 'bedrooms') }}
+  </div>
+  <div class="col-6 col-md-3">
+    <label class="form-label" for="bathrooms">Bathrooms</label>
+    <input class="form-control {{ 'is-invalid' if errors.bathrooms }}" type="number" id="bathrooms" name="bathrooms" min="1" max="12" step="1" value="{{ values.bathrooms }}" required>
+    {{ field_error(errors, 'bathrooms') }}
+  </div>
+  <div class="col-6 col-md-3">
+    <label class="form-label" for="size_sqm">Size (sqm)</label>
+    <input class="form-control {{ 'is-invalid' if errors.size_sqm }}" type="number" id="size_sqm" name="size_sqm" min="20" max="5000" step="any" value="{{ values.size_sqm }}" required>
+    {{ field_error(errors, 'size_sqm') }}
+  </div>
+  <div class="col-6 col-md-3">
+    <label class="form-label" for="year_built">Year built</label>
+    <input class="form-control {{ 'is-invalid' if errors.year_built }}" type="number" id="year_built" name="year_built" min="1900" max="{{ YEAR_MAX }}" step="1" value="{{ values.year_built }}" required>
+    {{ field_error(errors, 'year_built') }}
+  </div>
+  <div class="col-6 col-md-3">
+    <label class="form-label" for="parking_spaces">Parking spaces</label>
+    <input class="form-control {{ 'is-invalid' if errors.parking_spaces }}" type="number" id="parking_spaces" name="parking_spaces" min="0" max="20" step="1" value="{{ values.parking_spaces }}">
+    {{ field_error(errors, 'parking_spaces') }}
+  </div>
+  <div class="col-12 col-md-9 d-flex flex-wrap align-items-end gap-4 pb-1">
+    {% for name, label in [('furnished', 'Furnished'), ('has_pool', 'Swimming pool'), ('has_security', '24h security')] %}
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="{{ name }}" name="{{ name }}" value="1" {{ 'checked' if values[name] in (1, '1', True, 'on') }}>
+        <label class="form-check-label" for="{{ name }}">{{ label }}</label>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endmacro %}
+
+{% macro property_row(p) %}
+<tr>
+  <td class="text-secondary">{{ p.id }}</td>
+  <td><a href="{{ url_for('main.property_detail', property_id=p.id) }}">{{ p.title }}</a></td>
+  <td>{{ p.location }}</td>
+  <td>{{ p.property_type }}</td>
+  <td class="text-end">{{ p.bedrooms }}</td>
+  <td class="text-end">{{ '%g'|format(p.size_sqm) }}</td>
+  <td class="text-end fw-semibold">{{ p.price|naira }}</td>
+</tr>
+{% endmacro %}

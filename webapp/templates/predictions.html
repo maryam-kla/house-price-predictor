@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}Prediction history{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+  <div>
+    <h1 class="h3 mb-0">Prediction history</h1>
+    <p class="text-secondary mb-0">{{ rows|length }} saved prediction{{ 's' if rows|length != 1 }}{{ ' (latest 200 shown)' if rows|length >= 200 }}</p>
+  </div>
+  <div class="d-flex flex-wrap gap-2">
+    <div class="btn-group">
+      <a class="btn btn-outline-secondary" href="{{ url_for('main.predictions_export', fmt='csv') }}"><i class="bi bi-download me-1"></i> CSV</a>
+      <a class="btn btn-outline-secondary" href="{{ url_for('main.predictions_export', fmt='json') }}">JSON</a>
+    </div>
+    {% if rows %}
+    <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#confirmClear"><i class="bi bi-trash me-1"></i> Clear all</button>
+    {% endif %}
+  </div>
+</div>
+
+{% if rows %}
+<div class="card shadow-sm">
+  <div class="table-responsive">
+    <table class="table table-hover align-middle small mb-0">
+      <thead class="table-light"><tr>
+        <th>#</th><th>Date</th><th>Property</th><th>Location</th><th class="text-end">Sqm</th>
+        <th class="text-end">Estimate</th><th class="text-end">Range</th><th>Note</th><th></th>
+      </tr></thead>
+      <tbody>
+      {% for r in rows %}
+        <tr>
+          <td class="text-secondary">{{ r.id }}</td>
+          <td>{{ r.created_at[:16] }}</td>
+          <td>{{ r.bedrooms }}-bed {{ r.property_type }}</td>
+          <td>{{ r.location }}</td>
+          <td class="text-end">{{ '%g'|format(r.size_sqm) }}</td>
+          <td class="text-end fw-semibold">{{ r.predicted_price|naira }}</td>
+          <td class="text-end text-secondary">{{ r.lower_bound|naira_compact }} to {{ r.upper_bound|naira_compact }}</td>
+          <td>
+            <form method="post" action="{{ url_for('main.prediction_note', prediction_id=r.id) }}" class="d-flex gap-1">
+              {{ csrf_field() }}
+              <input class="form-control form-control-sm note-input" name="note" maxlength="200" value="{{ r.note }}" aria-label="Note for prediction {{ r.id }}">
+              <button class="btn btn-sm btn-outline-secondary" type="submit" title="Save note"><i class="bi bi-check2"></i></button>
+            </form>
+          </td>
+          <td>
+            <form method="post" action="{{ url_for('main.prediction_delete', prediction_id=r.id) }}" onsubmit="return confirm('Delete prediction #{{ r.id }}?');">
+              {{ csrf_field() }}
+              <button class="btn btn-sm btn-outline-danger" type="submit" title="Delete"><i class="bi bi-trash"></i></button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="modal fade" id="confirmClear" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title h5">Delete all predictions?</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body">This removes every saved prediction. Export them first if you need a copy.</div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+      <form method="post" action="{{ url_for('main.predictions_clear') }}">{{ csrf_field() }}<button class="btn btn-danger" type="submit">Delete all</button></form>
+    </div>
+  </div></div>
+</div>
+{% else %}
+  <div class="card text-center text-secondary py-5">No predictions yet. <a href="{{ url_for('main.index') }}">Make your first prediction</a>.</div>
+{% endif %}
+{% endblock %}

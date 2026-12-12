@@ -1,0 +1,47 @@
+/* House Price Predictor: custom styles on top of Bootstrap 5 */
+:root {
+  --brand: #1f5fbf;
+  --brand-dark: #174a96;
+  --brand-soft: #e8f0fc;
+  --ink: #1b1f24;
+  --muted: #5c6670;
+}
+
+body { background: #f6f8fb; color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; }
+
+.bg-brand { background: var(--brand); }
+.text-brand { color: var(--brand) !important; }
+.border-brand { border-color: var(--brand) !important; border-width: 2px; }
+
+.btn-brand { background: var(--brand); border-color: var(--brand); color: #fff; }
+.btn-brand:hover, .btn-brand:focus { background: var(--brand-dark); border-color: var(--brand-dark); color: #fff; }
+
+.card { border-radius: .75rem; border-color: #e3e8ef; }
+.shadow-sm { box-shadow: 0 1px 3px rgba(16, 24, 40, .06) !important; }
+
+.result-card { animation: pop .25s ease-out; }
+@keyframes pop { from { transform: scale(.98); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.stat { background: var(--brand-soft); border-radius: .6rem; padding: .75rem .5rem; }
+.stat-value { font-size: 1.25rem; font-weight: 700; color: var(--brand-dark); }
+.stat-label { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+
+.kpi { padding: 1rem 1.25rem; }
+.kpi .kpi-label { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
+.kpi .kpi-value { font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+.kpi .kpi-sub { font-size: .8rem; color: var(--muted); }
+
+.chart-box { position: relative; height: 320px; }
+.chart-box.tall { height: 400px; }
+
+.table td, .table th { white-space: nowrap; }
+.note-input { min-width: 160px; }
+
+.navbar-brand { letter-spacing: .01em; }
+footer { background: #fff; }
+
+@media (max-width: 576px) {
+  .display-6 { font-size: 1.9rem; }
+  .chart-box { height: 260px; }
+}

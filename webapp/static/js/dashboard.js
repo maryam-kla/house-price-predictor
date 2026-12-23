@@ -2,8 +2,8 @@
 (function () {
   "use strict";
 
-  const BLUE = "#1f5fbf";
-  const BLUE_LIGHT = "#9dbbe8";
+  const BLUE = "#284a40";
+  const BLUE_LIGHT = "#f4a276";
   const GREY = "#8a94a0";
 
   const naira = (v) => {

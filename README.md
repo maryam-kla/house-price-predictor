@@ -5,7 +5,7 @@
 A web application that predicts the market price of residential property in Lagos, Nigeria. It uses a machine-learning regression model trained on location, property type, number of bedrooms and bathrooms, floor size, age and amenities. Users can get instant price estimates, manage property listings, check whether an asking price is fair, review their prediction history and explore the market on an interactive dashboard.
 
 > **Live demo:** _add the deployed link here_
-> **Repository:** _add the GitHub link here_
+> **Repository:** https://github.com/maryam-kla/house-price-predictor
 
 ![Prediction page](docs/images/screen_predict.png)
 
@@ -15,7 +15,7 @@ A web application that predicts the market price of residential property in Lago
 
 | Area | What it does |
 | --- | --- |
-| **Price prediction** | Enter a property's details and get an estimated price with a likely range (about 80% of real prices fell inside it during testing). Similar listings in the same area are shown alongside. |
+| **Price prediction** | Enter a property's details and get an estimated price with a likely range (about 80% of test prices fell inside it during testing). Similar listings in the same area are shown alongside. |
 | **Machine learning** | Trains and compares three regression algorithms (Ridge Regression, Random Forest, Gradient Boosting), keeps the most accurate one, checks it with 5-fold cross-validation and saves it to disk. |
 | **Listings (CRUD)** | Create, view, edit and delete property listings stored in SQLite. Search, filter by location, type and bedrooms, sort and paginate. |
 | **Price check** | Each listing shows whether its asking price is *below market*, *fair* or *above market* compared with the model's estimate. |

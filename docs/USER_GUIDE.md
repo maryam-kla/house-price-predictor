@@ -22,21 +22,22 @@ This guide explains how to use the House Price Prediction System. No programming
 - **Online:** open the live link given in the README.
 - **On your own computer:** follow the installation steps in the README, run `python run.py` and open <http://127.0.0.1:5000>.
 
-The menu at the top has five pages: **Predict**, **Listings**, **History**, **Dashboard** and **About**. On a phone, tap the ☰ button to open the menu.
+The menu at the top has five pages: **Valuation**, **Listings**, **History**, **Dashboard** and **About**. On a phone, tap the ☰ button to open the menu.
 
 ## 2. Predicting a price
 
-1. Go to **Predict** (the home page).
+1. Go to **Valuation** (the home page).
 2. Choose the **Location** and **Property type**.
 3. Enter the number of **Bedrooms** and **Bathrooms**, the **Size** in square metres, the **Year built** and the number of **Parking spaces**.
-4. Switch on **Furnished**, **Swimming pool** or **24h security** if they apply.
+4. Select **Furnished**, **Swimming pool** or **24h security** if they apply.
 5. Optionally type a **Note** (for example the client's name) to help you find the prediction later.
-6. Click **Predict price**.
+6. Review the live property summary. The architectural illustration responds to property type and amenities. It is not a scale drawing. Use the expand button to see a larger view.
+7. Click **Predict price**. On a phone, the estimate scrolls into view. If you change the inputs, submit again to refresh the estimate.
 
 The result card shows:
 
 - **Estimated price:** the model's best estimate in Naira.
-- **Likely range:** during testing, about 80% of real prices fell inside this range.
+- **Likely range:** during testing, about 80% of test prices fell inside this range.
 - **Price per sqm** and the **model** that made the prediction.
 - **Similar listings** in the same location, so you can compare.
 

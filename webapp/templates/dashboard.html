@@ -14,7 +14,7 @@
 
 <div class="row g-3 mb-4">
   <div class="col-6 col-lg-3"><div class="card shadow-sm kpi h-100">
-    <div class="kpi-label">Model accuracy (R²)</div>
+    <div class="kpi-label">Model fit (R²)</div>
     <div class="kpi-value text-brand">{{ '%.3f'|format(info.metrics.r2) }}</div>
     <div class="kpi-sub">5-fold CV {{ '%.3f'|format(info.cv_r2_mean) }} ± {{ '%.3f'|format(info.cv_r2_std) }}</div>
   </div></div>

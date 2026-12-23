@@ -3,25 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}House Price Predictor{% endblock %} · Lagos House Price Predictor</title>
+  <title>{% block title %}House Price Predictor{% endblock %} · House Price Predictor</title>
   <link href="{{ url_for('static', filename='vendor/bootstrap/bootstrap.min.css') }}" rel="stylesheet">
   <link href="{{ url_for('static', filename='vendor/bootstrap-icons/bootstrap-icons.min.css') }}" rel="stylesheet">
   <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-brand">
+<nav class="navbar navbar-expand-lg navbar-light bg-brand">
   <div class="container">
-    <a class="navbar-brand fw-semibold" href="{{ url_for('main.index') }}"><i class="bi bi-house-door-fill me-1"></i> House Price Predictor</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <a class="navbar-brand fw-semibold" href="{{ url_for('main.index') }}"><svg aria-hidden="true" width="39" height="40" viewBox="0 0 40 40"><path fill="#de5027" d="M2 34V15L19 3v31h-6V14l-5 4v16zm20 0V3l16 12v19h-6V18l-4-4v20z"/></svg> House Price Predictor</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
     <div class="collapse navbar-collapse" id="nav">
       {% set ep = request.endpoint or '' %}
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.index' }}" href="{{ url_for('main.index') }}">Predict</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep.startswith('main.propert') }}" href="{{ url_for('main.properties') }}">Listings</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep.startswith('main.prediction') }}" href="{{ url_for('main.predictions') }}">History</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.dashboard' }}" href="{{ url_for('main.dashboard') }}">Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.about' }}" href="{{ url_for('main.about') }}">About</a></li>
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.index' }}" href="{{ url_for('main.index') }}"><i class="bi bi-house"></i> Valuation</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep.startswith('main.propert') }}" href="{{ url_for('main.properties') }}"><i class="bi bi-buildings"></i> Listings</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep.startswith('main.prediction') }}" href="{{ url_for('main.predictions') }}"><i class="bi bi-clock-history"></i> History</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.dashboard' }}" href="{{ url_for('main.dashboard') }}"><i class="bi bi-grid"></i> Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'main.about' }}" href="{{ url_for('main.about') }}"><i class="bi bi-info-circle"></i> About</a></li>
       </ul>
+      <a class="new-entry" href="{{ url_for('main.property_new') }}"><i class="bi bi-plus-lg"></i> Add listing</a>
     </div>
   </div>
 </nav>

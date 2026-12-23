@@ -13,7 +13,7 @@
       <li>Because prices are heavily right-skewed, the model learns the logarithm of the price.</li>
       <li>Three algorithms are trained on 80% of the data and compared on the other 20%: {{ info.comparison.keys()|join(', ') }}.</li>
       <li>The best one (<strong>{{ info.model_name }}</strong>, R² {{ '%.3f'|format(info.metrics.r2) }}) is cross-validated, refitted on all data and saved.</li>
-      <li>The likely range around each estimate comes from the spread of errors on the test set (about 80% of real prices fell inside it).</li>
+      <li>The likely range around each estimate comes from the spread of errors on the test set (about 80% of test prices fell inside it).</li>
     </ol>
 
     <h2 class="h5 mt-4">Features used</h2>

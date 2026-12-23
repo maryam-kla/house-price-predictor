@@ -2,30 +2,30 @@
 {% from "_macros.html" import feature_fields with context %}
 {% block title %}Predict a price{% endblock %}
 {% block content %}
-<div class="row g-4">
-  <div class="col-lg-7">
-    <h1 class="h3 mb-1">Predict a property price</h1>
-    <p class="text-secondary">Enter the details of a property in Lagos. The model estimates its market price and a likely range.</p>
-    <form method="post" class="card card-body shadow-sm" novalidate>
+<header class="headline">
+  <div><div class="eyeline"><span></span> LAGOS &nbsp; / &nbsp; RESIDENTIAL</div><h1>Property <em>valuation</em></h1></div>
+  <a class="history" href="{{ url_for('main.predictions') }}">Previous estimates <i class="bi bi-arrow-up-right"></i></a>
+</header>
+<div class="workspace">
+  <div class="inputs">
+    <form method="post" class="estimator" novalidate>
+      <div class="section-title"><h2>Property details</h2><a href="{{ url_for('main.index') }}"><i class="bi bi-arrow-counterclockwise"></i> Reset</a></div>
       {{ csrf_field() }}
       {{ feature_fields(values, errors) }}
-      <div class="mt-3">
-        <label class="form-label" for="note">Note (optional)</label>
-        <input class="form-control" id="note" name="note" maxlength="200" placeholder="e.g. Client enquiry, Lekki duplex" value="{{ values.note or '' }}">
-      </div>
-      <div class="mt-4 d-flex gap-2">
-        <button class="btn btn-brand px-4" type="submit"><i class="bi bi-calculator me-1"></i> Predict price</button>
-        <a class="btn btn-outline-secondary" href="{{ url_for('main.index') }}">Reset</a>
-      </div>
+      <details class="note" {% if values.note or errors.note %}open{% endif %}>
+        <summary><i class="bi bi-pencil-square"></i> Add a note</summary>
+        <label class="visually-hidden" for="note">Note</label>
+        <input class="form-control mt-2" id="note" name="note" maxlength="200" placeholder="e.g. Lekki duplex for a client" value="{{ values.note or '' }}">
+      </details>
+      <button class="btn btn-brand estimate" type="submit">Predict price <i class="bi bi-arrow-right"></i></button>
     </form>
   </div>
-
-  <div class="col-lg-5">
+  <aside class="valuation">
     {% if result %}
-      <div class="card shadow-sm border-brand result-card" id="result">
+      <div class="card shadow-sm border-brand result-card" id="result" tabindex="-1">
         <div class="card-body">
           <div class="text-secondary small text-uppercase fw-semibold">Estimated price</div>
-          <div class="display-6 fw-bold text-brand my-1">{{ result.predicted_price|naira }}</div>
+          <div class="price display-6 fw-bold text-brand my-1">{{ result.predicted_price|naira }}</div>
           <div class="text-secondary">Likely range: <strong>{{ result.lower_bound|naira_compact }}</strong> to <strong>{{ result.upper_bound|naira_compact }}</strong></div>
           <hr>
           <dl class="row small mb-0">
@@ -51,23 +51,22 @@
         </div>
       {% endif %}
     {% else %}
-      <div class="card shadow-sm h-100">
-        <div class="card-body">
-          <h2 class="h5">How it works</h2>
-          <ol class="small text-secondary ps-3">
-            <li>Your input is validated (e.g. size must be realistic for the number of bedrooms).</li>
-            <li>The trained <strong>{{ info.model_name }}</strong> model estimates the price.</li>
-            <li>The range shows where about 80% of real prices fell during testing.</li>
-            <li>Every prediction is saved, so you can review, annotate and export it later.</li>
-          </ol>
-          <div class="row text-center g-2 mt-3">
-            <div class="col-4"><div class="stat"><div class="stat-value">{{ '%.1f'|format(info.metrics.r2 * 100) }}%</div><div class="stat-label">R² accuracy</div></div></div>
-            <div class="col-4"><div class="stat"><div class="stat-value">{{ info.metrics.mape|percent }}</div><div class="stat-label">Avg. error</div></div></div>
-            <div class="col-4"><div class="stat"><div class="stat-value">{{ '{:,}'.format(info.n_samples) }}</div><div class="stat-label">Training rows</div></div></div>
-          </div>
-        </div>
-      </div>
+      <section class="studio">
+        <div class="model-head"><span><i class="bi bi-geo-alt"></i> <b id="area">{{ values.location }}</b>, Lagos</span><button type="button" id="expand" aria-label="Enlarge architectural model" title="Enlarge model"><i class="bi bi-arrows-fullscreen"></i></button></div>
+        <svg id="model" viewBox="0 0 630 385" role="img" aria-label="Illustrative architectural model, not to scale"></svg>
+        <div class="model-foot"><div><div class="eyeline">PROPERTY PREVIEW</div><h2 id="kind">{{ values.property_type }}</h2></div><div class="area-number"><b id="size"></b> m²</div></div>
+        <div class="facts"><span><i class="bi bi-door-open"></i><b id="beds"></b> beds</span><span><i class="bi bi-droplet"></i><b id="baths"></b> baths</span><span><i class="bi bi-car-front"></i><b id="parking"></b> parking</span></div>
+      </section>
+      <dialog id="zoom"><form method="dialog"><button aria-label="Close preview"><i class="bi bi-x-lg"></i></button></form><div></div><p>Illustrative model · not to scale</p></dialog>
     {% endif %}
-  </div>
+    <div class="model-info"><div class="disclosure"><i class="bi bi-database"></i> Synthetic training data · For educational use</div>
+    <details class="method">
+      <summary><i class="bi bi-info-circle"></i> Methodology</summary>
+      <p>{{ info.model_name }} uses the property details you enter. About 80% of test prices fell inside the predicted range. This is a model estimate, not an appraisal.</p>
+      <p>Each prediction is saved to your history for notes and export.</p>
+      <div class="metrics"><span>R² score <b>{{ '%.3f'|format(info.metrics.r2) }}</b></span><span>Avg. error <b>{{ info.metrics.mape|percent }}</b></span><span>Training rows <b>{{ '{:,}'.format(info.n_samples) }}</b></span></div>
+    </details></div>
+  </aside>
 </div>
 {% endblock %}
+{% block scripts %}<script src="{{ url_for('static',filename='js/preview.js') }}"></script>{% endblock %}
